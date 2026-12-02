@@ -19,7 +19,7 @@
 <:sd><line>
 <:func> <1><1> <1> <0><line>
 <:se><line>
-<rname><diamond>Ogyon<line>
+<rname><diamond>Molly Mist<line>
 <:obj> <2> <4><line>
 Oh, Lord Starfy! I must thank you once<line>
 again for the favor earlier.<line>
@@ -29,12 +29,12 @@ again for the favor earlier.<line>
 <:se><line>
 <rname><diamond>Moe<line>
 <:obj> <1> <4><line>
-Yo, Kunoichi Gals! It ain't safe here, ya<line>
+Yo, Ninja Gals! It ain't safe here, ya<line>
 gotta get outta here!<line>
 <redname><diamond>Moe<line>
 Listen...<line>
 <:c><line>
-<redname><diamond>Ogyon<line>
+<redname><diamond>Molly Mist<line>
 <:obj> <2> <4><line>
 Understood. I shall immediately contact our<line>
 comrades in order to remove the bombs.<line>
@@ -44,7 +44,7 @@ comrades in order to remove the bombs.<line>
 Are you dense!? That won't be enough, so<line>
 just get outta here!!!<line>
 <:c><line>
-<redname><diamond>Ogyon<line>
+<redname><diamond>Molly Mist<line>
 <:obj> <2> <4><line>
 Not to worry, we have more than enough<line>
 allies for this.<line>
@@ -54,7 +54,7 @@ allies for this.<line>
 How many friends do you have that can<line>
 get rid of 500 bombs!?<line>
 <:c><line>
-<redname><diamond>Ogyan<line>
+<redname><diamond>Mellie Mest<line>
 <:obj> <3> <4><line>
 We have roughly two hundred million<line>
 comrades.<line>
@@ -63,20 +63,20 @@ comrades.<line>
 <:obj> <1> <4><line>
 TW-TWO HUNDRED MILLION!?<line>
 <:c><line>
-<redname><diamond>Ogyon<line>
+<redname><diamond>Molly Mist<line>
 <:obj> <2> <4><line>
 Ocean Sunfish families are very large.<line>
 Leave the bombs to us.<line>
-<redname><diamond>Ogyon<line>
+<redname><diamond>Molly Mist<line>
 Lord Starfy, I would like for you to pursue<line>
-Echigyoya.<line>
+Swindlefin.<line>
 <:c><line>
-<redname><diamond>Ogyan<line>
+<redname><diamond>Mellie Mest<line>
 <:obj> <3> <4><line>
 Our comrades have told us that you may<line>
 find him in the next room.<line>
 <:c><line>
-<redname><diamond>Ogyon<line>
+<redname><diamond>Molly Mist<line>
 <:obj> <2> <4><line>
 Well then, I leave this in your hands.<line>
 <:c><line>
@@ -95,8 +95,8 @@ Well then, I leave this in your hands.<line>
 <wait>:<1><line>
 <:func> <2><2> <-><1><line>
 <rname><diamond>Moe<line>
-Let's leave the bombs to those Kunoichi<line>
-gals. We gotta go find Echigyoya!<line>
+Let's leave the bombs to those ninja<line>
+gals. We gotta go find Swindlefin!<line>
 <redname><diamond>Moe<line>
 But still...Two hundred million...<line>
 <:end><line>

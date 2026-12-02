@@ -18,10 +18,10 @@
 <:func> <1><1> <7> <0><line>
 <:func> <2><2> <-><1><line>
 <:se><line>
-<rname><diamond>Echigyoya<line>
+<rname><diamond>Swindlefin<line>
 How naive of you. Did you really think I<line>
 wouldn't notice I was being followed?<line>
-<redname><diamond>Echigyoya<line>
+<redname><diamond>Swindlefin<line>
 You've been lured right out into the open!<line>
 Ohohohoho!<line>
 <:c><line>

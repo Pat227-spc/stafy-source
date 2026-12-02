@@ -16,7 +16,7 @@
 
 :<1><line>
 <:func> <2><2> <-><1><line>
-<rname><diamond>Funazou<line>
+<rname><diamond>Cletus Carp<line>
 It doesn't look like Ressie's home at the<line>
 moment. Did he go out for a walk?<line>
 <:end><line>

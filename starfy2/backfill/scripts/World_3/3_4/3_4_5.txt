@@ -17,21 +17,21 @@
 <:if> <3><4><1><0> <go> <1><line>
 <:flagon> <3><4><1><0><line>
 <:func> <2><2> <-><1><line>
-<rname><diamond>Gaganmo<line>
-Ah, it's sooooooo goooooooooood~! Oden<line>
-really is the only thing to eat with<line>
-Ganmodoki!<line>
-<redname><diamond>Gaganmo<line>
+<rname><diamond>Chilisquirrel<line>
+Ah, it's sooooooo goooooooooood~! Chili<line>
+really is the best thing to eat with<line>
+cornbread!<line>
+<redname><diamond>Chilisquirrel<line>
 Hm? Hey, you! You must be strong if you<line>
 made it up here!<line>
-<redname><diamond>Gaganmo<line>
+<redname><diamond>Chilisquirrel<line>
 How does this sound... What if I teach you<line>
 my secret technique as a reward?<line>
-<redname><diamond>Gaganmo<line>
+<redname><diamond>Chilisquirrel<line>
 I call it the '<textcolor_d>Glide<textcolor_0>' ability! You can use it to<line>
 cross HUGE gaps! I'm sure you'll be able to<line>
 use it no problemo!<line>
-<redname><diamond>Gaganmo<line>
+<redname><diamond>Chilisquirrel<line>
 Just go in the door behind me, and make it<line>
 back to me. Go, go! Try it out!<line>
 <:c><line>
@@ -53,15 +53,15 @@ back to me. Go, go! Try it out!<line>
 <:exit><line>
 <wait>:<1><line>
 <:func> <2><2> <-><1><line>
-<rname><diamond>Gaganmo<line>
+<rname><diamond>Chilisquirrel<line>
 Doesn't gliding feel so liberating~?<line>
-<redname><diamond>Gaganmo<line>
+<redname><diamond>Chilisquirrel<line>
 Huh? Why's it called 'Glide' and not 'Soar'?<line>
-<redname><diamond>Gaganmo<line>
+<redname><diamond>Chilisquirrel<line>
 Eh, who cares, who cares! It doesn't matter<line>
 one bit!<line>
-<redname><diamond>Gaganmo<line>
-As long as I have my ganmodoki, life is<line>
+<redname><diamond>Chilisquirrel<line>
+As long as I have my chili, life is<line>
 great~!<line>
 <:end><line>
 <end>

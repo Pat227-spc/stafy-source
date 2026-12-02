@@ -28,7 +28,7 @@ annoying!<line>
 <redname><diamond>Puchi Ogura #9<line>
 I'm never giving him this treasure!<line>
 <:c><line>
-<redname><diamond>Jiiyan<line>
+<redname><diamond>Jeeves<line>
 <:obj> <1> <4><line>
 But of course, young master. Now come, Sir<line>
 Starfy!<line>
@@ -44,11 +44,11 @@ Starfy!<line>
 Waaaah! He's back! Just give up already, I<line>
 wanna take a nap!!!<line>
 <:c><line>
-<redname><diamond>Jiiyan<line>
+<redname><diamond>Jeeves<line>
 <:obj> <1> <4><line>
 I understand, young master. Leave this<line>
-small fry to old Jiiyan.<line>
-<redname><diamond>Jiiyan<line>
+small fry to old Jeeves.<line>
+<redname><diamond>Jeeves<line>
 I'll do my duty as a butler, and clean up<line>
 this mess.<line>
 <:c><line>
@@ -61,11 +61,11 @@ this mess.<line>
 <:obj> <2> <4><line>
 Waaaah! Give it back! That's my treasure!<line>
 <:c><line>
-<redname><diamond>Jiiyan<line>
+<redname><diamond>Jeeves<line>
 <:obj> <1> <4><line>
 That is exactly right! Everything in this<line>
 world belongs to the young master!<line>
-<redname><diamond>Jiiyan<line>
+<redname><diamond>Jeeves<line>
 Sir Starfy! Give back his treasure!<line>
 <:c><line>
 <wait><:sd><line>

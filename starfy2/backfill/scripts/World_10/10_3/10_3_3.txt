@@ -26,31 +26,31 @@ Shhh, keep it down!...Look over there...<line>
 <rname><diamond>Puchi Ogura #10<line>
 <:obj> <2> <4><line>
 Hm. Then I have indeed received the goods,<line>
-Echigyoya.<line>
+Swindlefin.<line>
 <:c><line>
-<redname><diamond>Echigyoya<line>
+<redname><diamond>Swindlefin<line>
 <:obj> <3> <4><line>
 Hohoho... it certainly was hard to bring all<line>
 these weapons.<line>
-<redname><diamond>Echigyoya<line>
+<redname><diamond>Swindlefin<line>
 I am sure your father will be pleased in<line>
 that castle of his.<line>
 <:c><line>
 <redname><diamond>Puchi Ogura #10<line>
 <:obj> <2> <4><line>
-It's about that kunoichi from before... Now<line>
+It's about that ninja from before... Now<line>
 that she knows about our secret...<line>
 <:c><line>
-<redname><diamond>Echigyoya<line>
+<redname><diamond>Swindlefin<line>
 <:obj> <3> <4><line>
 Hohoho. Don't worry about that, my liege. I<line>
 have already made such preparations.<line>
 <:c><line>
 <redname><diamond>Puchi Ogura #10<line>
 <:obj> <2> <4><line>
-...You are truly an evil one, Echigyoya.<line>
+...You are truly an evil one, Swindlefin.<line>
 <:c><line>
-<redname><diamond>Echigyoya<line>
+<redname><diamond>Swindlefin<line>
 <:obj> <3> <4><line>
 But not as evil as you, Lord Tenth!<line>
 Hooohohohoho!<line>
@@ -69,10 +69,10 @@ Hooohohohoho!<line>
 W-what a shady convo... Somethin' about<line>
 carrying weapons?<line>
 <redname><diamond>Moe<line>
-Anyways, is that kunoichi lady gonna be<line>
+Anyways, is that ninja lady gonna be<line>
 alright?<line>
 <redname><diamond>Moe<line>
-That Echigyoya jerk said somethin' about<line>
+That Swindlefin jerk said somethin' about<line>
 'preparations'...<line>
 <redname><diamond>Moe<line>
 That means we gotta hurry and let her<line>

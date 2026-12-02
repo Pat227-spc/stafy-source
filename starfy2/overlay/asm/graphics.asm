@@ -1157,6 +1157,10 @@ GamelogoPal2:
 .org 0x082C7F38
 	.word PostCredScreenOBJ
 
+;PostCreditScreen, post-game table (Treasure Perfect, issue #7): reuse the English banner
+.org 0x082C7FC8
+	.word PostCredScreenOBJ
+
 ;World 4-3 Goal Flag
 ;[v0.9.2 overlay: excluded, ours wins / decision item] .org 0x082A94C4
 ;[v0.9.2 overlay: excluded, ours wins / decision item] 	.word Goalflag4_3

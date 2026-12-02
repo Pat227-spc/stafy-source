@@ -20,13 +20,13 @@
 <:func> <1> <1> <0><line>
 <:func> <6> <1> <0><line>
 <:se><line>
-<rname><diamond>Horun<line>
+<rname><diamond>Blowhorn<line>
 <:obj> <2> <4><line>
 Finally, you came! Long time no see, Starfy!<line>
 Sorry to cut this short, but <textcolor_d>Pufftop<textcolor_0>'s in<line>
 trouble!<line>
 <:c><line>
-<redname><diamond>Horun<line>
+<redname><diamond>Blowhorn<line>
 There's no time to waste! We have to get<line>
 you back up there!<line>
 <:c><line>
@@ -35,11 +35,11 @@ you back up there!<line>
 Wait, we still got some business down here!<line>
 That Puchi brat still needs a spanking!<line>
 <:c><line>
-<redname><diamond>Horun<line>
+<redname><diamond>Blowhorn<line>
 <:obj> <2> <4><line>
 No problem! That guy's on the clouds right<line>
 below Pufftop!<line>
-<redname><diamond>Horun<line>
+<redname><diamond>Blowhorn<line>
 You can get back to dealing with that guy<line>
 once we're done!<line>
 <:c><line>
@@ -48,19 +48,19 @@ once we're done!<line>
 So we're just gonna-!? Ugh, whatever, fine!<line>
 We can deal with the brat later!<line>
 <:c><line>
-<redname><diamond>Horun<line>
+<redname><diamond>Blowhorn<line>
 <:obj> <2> <4><line>
 Just past here is a shortcut to Pufftop...<line>
 Or at least there would be if this machine<line>
 wasn't in the way!<line>
-<redname><diamond>Horun<line>
+<redname><diamond>Blowhorn<line>
 We can't get to the door with this thing<line>
 shooting eye beams!<line>
 <:c><line>
-<redname><diamond>Horun<line>
+<redname><diamond>Blowhorn<line>
 And weird guys in sunglasses keep<line>
 attackin' around here...<line>
-<redname><diamond>Horun<line>
+<redname><diamond>Blowhorn<line>
 We're counting on you, Starfy!<line>
 <:c><line>
 <wait><:sd><line>

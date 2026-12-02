@@ -22,7 +22,7 @@
 <:obj> <1> <4><line>
 <:func> <2><2> <-><1><line>
 <rname><diamond>Bawss<line>
-Hey-Oh! Good to see ya again, and good<line>
+HEY-OH! Good to see ya again, and good<line>
 timing too!<line>
 <redname><diamond>Bawss<line>
 Take a look at this.<line>

@@ -28,7 +28,7 @@ ready to play with you yet though...<line>
 Yeah, about that... Sorry, but we'll deal<line>
 with you later.<line>
 <:c><line>
-<redname><diamond>Horun<line>
+<redname><diamond>Blowhorn<line>
 <:obj> <2> <4><line>
 That's right! <textcolor_d>Pufftop<textcolor_0>'s in trouble!<line>
 <:c><line>
@@ -77,7 +77,7 @@ What do I care!? Don't ignore me, you jerks!<line>
 When you guys get back up here, I'll be<line>
 ready this time! I won't LET you ignore me!<line>
 <:c><line>
-<redname><diamond>Horun<line>
+<redname><diamond>Blowhorn<line>
 I'll wait at the top for you guuuuuuuuys!!!<line>
 <:c><line>
 <redname><diamond>Moe<line>

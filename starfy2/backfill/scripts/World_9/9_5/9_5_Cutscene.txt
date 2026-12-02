@@ -18,12 +18,12 @@
 <:func> <3> <2> <0><line>
 <:func> <3> <1> <3><line>
 <:se><line>
-<rname><diamond>Savako<line>
+<rname><diamond>Mackayla<line>
 Hello~ I said 'hello'~! Look, I'm a little<line>
 hungry so~...<line>
 [<wait_time> <1><8><0>]<line>
 <:func> <4><line>
-<redname><diamond>Savako<line>
+<redname><diamond>Mackayla<line>
 I would LOVE some pasta right about now~<line>
 Oh, and after that, entertain me while I<line>
 relax~<line>
@@ -36,7 +36,7 @@ attitude!!!<line>
 [<wait_time> <1><8><0>]<line>
 <:func> <4><line>
 <:c><line>
-<redname><diamond>Savako<line>
+<redname><diamond>Mackayla<line>
 Huh~? But aren't I your 'important<line>
 hostage'~? Wouldn't letting me go be bad<line>
 for you~?<line>
@@ -48,7 +48,7 @@ I...I mean, you're not wrong but-<line>
 [<wait_time> <1><8><0>]<line>
 <:func> <4><line>
 <:c><line>
-<redname><diamond>Savako<line>
+<redname><diamond>Mackayla<line>
 I'm glad you understand~ Now, hurry with<line>
 my pasta~ Oh, and after that, I want a new<line>
 outfit too~<line>

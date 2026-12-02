@@ -68,7 +68,8 @@ Ruby<end>
 //POINTER #10 @ $2C779C - STRING #10 @ $2C7558
 
 #WRITE(GBA,$2C779C)
-Gaganmo<end>
+//Chilisquirrel: pre-rendered nametag cells (caption holds 8 codes max; see tools/photo_caption_cells.py)
+<93AF><93FA><93FC><9467><9558><95AA><95BD><end>
 
 
 //POINTER #11 @ $2C77A0 - STRING #11 @ $2C7564
@@ -86,7 +87,7 @@ Tweeto<end>
 //POINTER #13 @ $2C77A8 - STRING #13 @ $2C7580
 
 #WRITE(GBA,$2C77A8)
-Savako<end>
+Mackayla<end>
 
 
 //POINTER #14 @ $2C77AC - STRING #14 @ $2C758C
@@ -122,11 +123,12 @@ Shurikit<end>
 //POINTER #19 @ $2C77C0 - STRING #19 @ $2C75D4
 
 #WRITE(GBA,$2C77C0)
-Kamone<end>
+//Busy Platy: pre-rendered nametag cells (caption holds 8 codes max; see tools/photo_caption_cells.py)
+<8344><8345><8346><8347><8348><8CBB><end>
 
 
 //POINTER #20 @ $2C77C4 - STRING #20 @ $2C75E0
-//Old Man Grizzly
+//Old Man Grizz: pre-rendered nametag cells (8 codes; 55 px; see tools/photo_caption_cells.py)
 #WRITE(GBA,$2C77C4)
 <8361><8362><8363><8364><8365><8366><8367><8343><end>
 
@@ -206,7 +208,7 @@ Taiblond<end>
 //POINTER #33 @ $2C77F8 - STRING #33 @ $2C768C
 
 #WRITE(GBA,$2C77F8)
-Horun<end>
+Blowhorn<end>
 
 
 //POINTER #34 @ $2C77FC - STRING #34 @ $2C7698
@@ -248,13 +250,15 @@ Ressie<end>
 //POINTER #40 @ $2C7814 - STRING #40 @ $2C76EC
 
 #WRITE(GBA,$2C7814)
-Funazou<end>
+//Cletus Carp: pre-rendered nametag cells (caption holds 8 codes max; see tools/photo_caption_cells.py)
+<9081><9574><9688><96BC><96CA><96DA><9746><end>
 
 
 //POINTER #41 @ $2C7818 - STRING #41 @ $2C76F8
 
 #WRITE(GBA,$2C7818)
-Jawbreaker<end>
+//Jawbreaker: pre-rendered nametag cells (caption holds 8 codes max; see tools/photo_caption_cells.py)
+<9770><97CD><9856><9857><8141><8145><815B><end>
 
 
 //POINTER #42 @ $2C781C - STRING #42 @ $2C7708
@@ -270,9 +274,9 @@ Fluffy<end>
 
 
 //POINTER #44 @ $2C7824 - STRING #44 @ $2C7724
-//The Kunoichi
+//The Ninjas: pre-rendered nametag cells 1753-1758 (was The Kunoichi, 7 cells; see tools/photo_caption_cells.py)
 #WRITE(GBA,$2C7824)
-<8E7E><8E84><8E9A><8EA9><8F5C><8F6F><8FAD><end>
+<8E7E><8E84><8E9A><8EA9><8F5C><8F6F><end>
 
 
 //POINTER #45 @ $2C7828 - STRING #45 @ $2C7734

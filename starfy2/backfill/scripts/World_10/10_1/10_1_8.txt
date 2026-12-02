@@ -15,23 +15,23 @@
 #JMP(000000)
 
 <:func> <2><2> <-><2><line>
-<rname><diamond>Ogyan<line>
+<rname><diamond>Mellie Mest<line>
 Hm!? Dubious individual, identify<line>
 yourself!...A <textcolor_d>secret message<textcolor_0>!?<line>
 <wait><:func> <1><8> <1> <7><1><line>
 <:obj> <2> <2> <1><line>
 [<wait_time> <6><0>]<line>
 <:obj> <2> <2> <0><line>
-<rname><diamond>Ogyan<line>
+<rname><diamond>Mellie Mest<line>
 ...What!? Such a sinister plot... I must warn<line>
 my comrades at once!<line>
-<redname><diamond>Ogyan<line>
+<redname><diamond>Mellie Mest<line>
 My deepest gratitude, Lord Starfy! I shall<line>
 not forget this kindness!<line>
-<redname><diamond>Ogyan<line>
+<redname><diamond>Mellie Mest<line>
 Beyond here, I have located some<line>
 treasure. You may take it with you.<line>
-<redname><diamond>Ogyan<line>
+<redname><diamond>Mellie Mest<line>
 Now, if you excuse me!!!<line>
 <:c><line>
 <wait><:obj> <1> <9> <2> <1><line>

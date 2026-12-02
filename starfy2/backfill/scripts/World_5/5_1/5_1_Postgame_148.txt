@@ -16,28 +16,28 @@
 
 <:func> <2><2> <-><1><line>
 <:obj> <1> <4><line>
-<rname><diamond>Orisu<line>
+<rname><diamond>Nutty<line>
 Oh hey, Starfy! Actually, we were just<line>
 talking about something...<line>
-<redname><diamond>Orisu<line>
+<redname><diamond>Nutty<line>
 We're gonna stop being so lovey-dovey<line>
 around everyone!<line>
 <:c><line>
 <wait><:obj> <2> <4><line>
-<rname><diamond>Korisu<line>
+<rname><diamond>Hazel<line>
 This makes us a little more mature, right?<line>
 <:c><line>
 <wait><:obj> <1> <4><line>
-<rname><diamond>Orisu<line>
+<rname><diamond>Nutty<line>
 Well, we should act more mature and kiss,<line>
 right? <textcolor_d><heart><textcolor_0><line>
 <:c><line>
 <wait><:obj> <2> <4><line>
-<rname><diamond>Korisu<line>
+<rname><diamond>Hazel<line>
 Kyaaa!!! <heart> A kiss!? How naughty~!! <heart><line>
 <:c><line>
 <wait><:obj> <1> <4><line>
-<rname><diamond>Orisu<line>
+<rname><diamond>Nutty<line>
 That's what you get for saying we're<line>
 mature now~ <textcolor_d><heart><textcolor_0>...Huh? What's wrong,<line>
 Starfy?<line>

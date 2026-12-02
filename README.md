@@ -6,6 +6,8 @@ Source handover for the English fan-translation patches of the three Densetsu no
 translation can be rebuilt and continued. Each folder is a standalone git repo that rebuilds its patch from a
 user-supplied base ROM. No ROMs are included.
 
+The current published patches are [stafy-patches v1.0.8](https://github.com/Pat227-spc/stafy-patches/releases/tag/v1.0.8) (Starfy 1 v1.0.6, Starfy 2 v1.0.2, Starfy 3 v1.0.7). The Starfy 2 folder here matches v1.0.2. The Starfy 1 and Starfy 3 folders still match v1.0.4 and v1.0.5; their later source will follow in a later update.
+
 ## Credits
 
 All credit goes to the translators and hackers who came before us. This is simply an assembly of their work, including the translations we used. We have no desire to take credit for it.
@@ -31,7 +33,7 @@ All credit goes to the translators and hackers who came before us. This is simpl
 
 - Starfy 2 title logo based on EASTWOOD2002's English 'The Legendary Starfy 2' logo concept (LaunchBox forums, 2023)
 
-Thanks: Giantbomb64 (reporting the World 2-1 crash), u/ComicGamerDragon (suggesting the English title logo).
+Thanks: Giantbomb64 (reporting the World 2-1 crash), u/ComicGamerDragon (suggesting the English title logo), and the player who reported the post-game Treasure Perfect screen in [issue #7](https://github.com/Pat227-spc/stafy-patches/issues/7).
 
 All translation credit belongs to the original translators. Starfy is (c) Nintendo / TOSE. Not affiliated with Nintendo.
 
@@ -47,11 +49,12 @@ Starfy 1 Eng v1.0.4
   Result:                            CRC32 A78A3D9C  SHA1 9c15719d20c06722679170cbd46c05b074add576
   Patch SHA1: Starfy.1.Eng.v1.0.4.bps                   3ed5334d3952ef700de43a23f1b3f9c1f571aae9
               Starfy.1.Eng.v1.0.4.STT.v1.1.base.bps     f7788a3c7cdeca007cd29a71d46888f8b1bd31d9
-Starfy 2 Eng v0.9.9
+Starfy 2 Eng v1.0.2
   Base:  Densetsu no Stafy 2 (Japan) CRC32 EA73EB54  SHA1 8322867cc4369307048deb20a8bb16c3dd0910df
-  Result (16 MiB, build.sh --rom16): CRC32 EC61D726  SHA1 bd3fbaf52e37bef3b58d3ba03437b337e69f4bf8
-  Patch SHA1: Starfy.2.Eng.v0.9.9.bps                   b3655af73d7e363c974c06d0346a8884c704bfd1
-  (Optional 32 MiB layout, build.sh without --rom16, not released: CRC32 EE1ED052  SHA1 f7b60e1a3de57f259a5b2f5a3c3e40b2686b7541)
+  Result (16 MiB, build.sh --rom16 --pad-tail plus tools/post_steps): CRC32 24CAAA74  SHA1 de9b263c47d6e20f4325fc0d044f2c6499d112cb
+  Patch SHA1: Starfy.2.Eng.v1.0.2.bps                   89122652fd1f23129692f136bb5899bfba2a8d20
+  Patch SHA-256:                                        102dc5c024ff493614a0074aa9ccdb44505542008811649f4c5d2b58ca0d156f
+  (Optional 32 MiB layout, build.sh without --rom16, not released)
 Starfy 3 Eng v1.0.5
   Base:  Densetsu no Stafy 3 (Japan) (Rev 1)  CRC32 2D6E4C3B  SHA1 dae5354bfe4ccafc92d22b1389265dbf1f79b636
   Alt base: Dimedime v1.0 English ROM         CRC32 850B4137  SHA1 179920be4a0ae5ed60137103deca4a760811517b
@@ -100,7 +103,7 @@ Everyone who built a tool we used:
 | folder | release | base ROM to supply | result CRC32 |
 |---|---|---|---|
 | `starfy1/` | Starfy 1 Eng v1.0.4 | Starfy Translation Team v1.1 English ROM, CRC32 F7CB8EE3 (SHA1 79c4f1847dace4efceecff0a211cf341ad372808); optional clean Densetsu no Stafy (Japan), CRC32 FAE94C8B (SHA1 75f6297f42c41e2a6d108de9a372308ad2df6a9c) | A78A3D9C |
-| `starfy2/` | Starfy 2 Eng v0.9.9 | Densetsu no Stafy 2 (Japan), CRC32 EA73EB54 (SHA1 8322867cc4369307048deb20a8bb16c3dd0910df) | EC61D726 (`--rom16`, 16 MiB; the release patch) |
+| `starfy2/` | Starfy 2 Eng v1.0.2 | Densetsu no Stafy 2 (Japan), CRC32 EA73EB54 (SHA1 8322867cc4369307048deb20a8bb16c3dd0910df) | 24CAAA74 (`--rom16 --pad-tail` plus `tools/post_steps/`; the release patch) |
 | `starfy3/` | Starfy 3 Eng v1.0.5 | Dimedime v1.0 English ROM, CRC32 850B4137 (SHA1 179920be4a0ae5ed60137103deca4a760811517b); optional clean Densetsu no Stafy 3 (Japan) (Rev 1), CRC32 2D6E4C3B (SHA1 dae5354bfe4ccafc92d22b1389265dbf1f79b636) | 7D5EC993 |
 
 ## Tools

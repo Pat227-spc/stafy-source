@@ -19,20 +19,20 @@
 <:sd><line>
 <:func> <1> <1> <0><line>
 <:se><line>
-<rname><diamond>Funazou<line>
+<rname><diamond>Cletus Carp<line>
 Ah, Detective Starlock! You're a little late,<line>
-but here we are. This is where <textcolor_d>Buyoyons<textcolor_0><line>
+but here we are. This is where <textcolor_d>Doughboys<textcolor_0><line>
 grow.<line>
-<redname><diamond>Funazou<line>
-Buyoyons are actually plants. They tend<line>
+<redname><diamond>Cletus Carp<line>
+Doughboys are actually plants. They tend<line>
 to fall from above.<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 Once they stick to you, they're hard to<line>
 get off, so be careful, Detective!<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 So this is where Ressie's daughter is... She<line>
 must be so scared.<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 That poor thing! We gotta hurry and save<line>
 her!<line>
 <:c><line>
@@ -45,10 +45,10 @@ her!<line>
 <:exit><line>
 <wait>:<1><line>
 <:func> <2><2> <-><1><line>
-<rname><diamond>Funazou<line>
-Those Buyoyon plants don't come off<line>
+<rname><diamond>Cletus Carp<line>
+Those Doughboy plants don't come off<line>
 easily.<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 Once that happens, it becomes very<line>
 difficult for you to move. Be careful!<line>
 <:end><line>

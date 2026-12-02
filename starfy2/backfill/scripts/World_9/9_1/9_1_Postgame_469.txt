@@ -19,23 +19,23 @@
 <:sd><line>
 <:flagon> <1><0><0><0><line>
 <:se><line>
-<rname><diamond>Funazou<line>
+<rname><diamond>Cletus Carp<line>
 Oh, Detective Starlock! I must thank you<line>
 for your efforts the other day.<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 But while you're here, could you do me<line>
 another favor? Would you mind buying some<line>
-Ressie Manju?<line>
-<redname><diamond>Funazou<line>
+Ressie Buns?<line>
+<redname><diamond>Cletus Carp<line>
 If I don't sell 100 of them, my wife will be<line>
 extremely angry with me...<line>
 <:end><line>
 <wait>:<1><line>
 <:func> <2><2> <-><1><line>
-<rname><diamond>Funazou<line>
+<rname><diamond>Cletus Carp<line>
 Truth is... I bought a new phone without my<line>
 wife knowing.<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 If she found out, she'd beat me<line>
 senseless... *shudder*...<line>
 <:end><line>

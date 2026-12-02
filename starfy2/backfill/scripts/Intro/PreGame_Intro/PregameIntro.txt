@@ -18,8 +18,9 @@
 <:se><line>
 <rname><diamond>Old Man Lobber<line>
 <:obj> <0> <4><line>
-Oh! You two arrived right on cue.<line>
-I heard everything from the King of Pufftop.<line>
+C-c-clakkity... Oh! You two<line>
+arrived right on cue. I heard<line>
+everything from the King of Pufftop.<line>
 <:c><line>
 <redname><diamond>Moe<line>
 <:obj> <1> <4><line>

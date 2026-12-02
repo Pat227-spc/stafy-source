@@ -2,7 +2,8 @@
 
 //BLOCK #000 NAME:		Save Point Message 58 (table 0x0814EA2C entry 114; stage key 0xFFFF)
 //Block Range: $0 - $AA
-//POINTER: 0x0814EBF4
+//POINTER: 0x0814EBF4 0x08006184
+//0x08006184: code literal in 0x08006170 (fallback for message id > 0x4AF), same JP scene 0x085EAE2C; added 2026-11-16 (L22)
 //Backfill: own translation from JP (no SUT text exists for save-point messages); repo draft English used for 1-7
 
 #VAR(Story, TABLE)

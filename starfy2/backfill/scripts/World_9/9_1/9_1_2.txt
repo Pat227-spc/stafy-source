@@ -19,7 +19,7 @@
 <:sd><line>
 <:func> <1> <2> <0><line>
 <:se><line>
-<rname><diamond>Funazou<line>
+<rname><diamond>Cletus Carp<line>
 Ah! I have found you!<line>
 <wait><:sd><line>
 <:obj> <1> <1><1> <2> <1><2><8> <-><1><6><line>
@@ -28,15 +28,15 @@ Ah! I have found you!<line>
 <:obj> <1> <7> <8><0> <1><2><8> <1><0><line>
 [<wait_time> <1><2><0>]<line>
 <:se><line>
-<rname><diamond>Funazou<line>
+<rname><diamond>Cletus Carp<line>
 You're Detective Starlock Polmes, ain'tcha?<line>
 I been waitin' on ya!<line>
 <wait><:func> <8> <0> <0><line>
 <:func> <8> <0> <9><9><line>
-<rname><diamond>Funazou<line>
+<rname><diamond>Cletus Carp<line>
 <:obj> <1> <4><line>
-Name's <textcolor_d>Funazou<textcolor_0>! Gosh, a famous fella like<line>
-you takin' on my request...<line>
+Name's <textcolor_d>Cletus Carp<textcolor_0>! Gosh, a famous fella<line>
+like you takin' on my request...<line>
 <:c><line>
 <wait><:sd><line>
 <:func> <6> <2> <1><line>
@@ -46,7 +46,7 @@ you takin' on my request...<line>
 Whoa there, hold your horses, old timer! His<line>
 name's Star-<line>
 <:c><line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 <:obj> <1> <4><line>
 Like I said, you're Detective Starlock, right?<line>
 And you must be his helper, Moeston!<line>
@@ -55,7 +55,7 @@ And you must be his helper, Moeston!<line>
 <:obj> <2> <4><line>
 HUH!? Who'd be *this* guy's assistant!?<line>
 <:c><line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 <:obj> <1> <4><line>
 Now, now... I got your reward all ready<line>
 for ya, don't you worry!<line>
@@ -64,7 +64,7 @@ for ya, don't you worry!<line>
 <:obj> <2> <4><line>
 Did you say...reward?<line>
 <:c><line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 <:obj> <1> <4><line>
 But of course, Moeston! I will give you a<line>
 treasure as my thanks.<line>
@@ -76,14 +76,14 @@ treasure as my thanks.<line>
 And that makes this guy the Great<line>
 Detective Starlock, right!?<line>
 <:c><line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 <:obj> <1> <4><line>
 Detective Polmes, lemme tell ya about<line>
 the case right quick.<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 I've called it, 'The Disappearance of<line>
 Ressie'...<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 You see, this is normally a peaceful area<line>
 thanks to Ressie's protection. But one<line>
 day...<line>
@@ -98,7 +98,7 @@ day...<line>
 <:func> <3> <2> <0><line>
 <:func> <3> <1> <3><line>
 <:se><line>
-<rname><diamond>Funazou<line>
+<rname><diamond>Cletus Carp<line>
 <:obj> <1> <4><line>
 And that was the last I saw of Ressie...<line>
 <:c><line>
@@ -107,7 +107,7 @@ And that was the last I saw of Ressie...<line>
 Hmm... So the day after that is when Ressie<line>
 went missing?<line>
 <:c><line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 <:obj> <1> <4><line>
 Detective Polmes! Please, I'm beggin'<line>
 ya! Find Ressie for us!<line>
@@ -120,7 +120,7 @@ a mystery that we can't solve!<line>
 Just make sure you've got our reward<line>
 ready!<line>
 <:c><line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 <:obj> <1> <4><line>
 Well then, best start at Ressie's house.<line>
 It's way out in the middle of the lake.<line>
@@ -137,14 +137,14 @@ It's way out in the middle of the lake.<line>
 <:exit><line>
 <wait>:<1><line>
 <:func> <2><2> <-><1><line>
-<rname><diamond>Funazou<line>
+<rname><diamond>Cletus Carp<line>
 Best start at Ressie's house. It's way<line>
 out in the middle of the lake.<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 I can't go. If I close up the shop, the<line>
 missus'll have my hide.<line>
-<redname><diamond>Funazou<line>
-Our shop? We sell Ressie Manju. It's our<line>
+<redname><diamond>Cletus Carp<line>
+Our shop? We sell Ressie Buns. It's our<line>
 speciality!<line>
 <:end><line>
 <end>

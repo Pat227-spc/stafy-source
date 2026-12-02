@@ -50,7 +50,7 @@ her go!<line>
 <redname><diamond>Puchi Ogura #9<line>
 <:obj> <2> <4><line>
 Ressie's daughter's an awful kid... That<line>
-Savako girl...<line>
+Mackayla girl...<line>
 <:c><line>
 <redname><diamond>Moe<line>
 <:obj> <1> <4><line>
@@ -85,7 +85,7 @@ southern island resort.<line>
 <:obj> <1> <4><line>
 ...You've been through a lot, huh...<line>
 <:c><line>
-<redname><diamond>Jiiyan<line>
+<redname><diamond>Jeeves<line>
 Young masterrrrr!<line>
 <:c><line>
 <wait><:obj> <3> <2> <1><line>
@@ -93,13 +93,13 @@ Young masterrrrr!<line>
 [<wait_time> <1><4><0>]<line>
 <rname><diamond>Puchi Ogura #9<line>
 <:obj> <2> <4><line>
-Ah, Jiiyan! These guys're bullying me!<line>
+Ah, Jeeves! These guys're bullying me!<line>
 <:c><line>
-<redname><diamond>Jiiyan<line>
+<redname><diamond>Jeeves<line>
 <:obj> <3> <4><line>
 We must take our leave for now, young<line>
 master.<line>
-<redname><diamond>Jiiyan<line>
+<redname><diamond>Jeeves<line>
 We can enact our revenge at any time...<line>
 Remember that, you wretches!<line>
 <:c><line>

@@ -16,7 +16,7 @@
 
 [<wait_time> <1>]<line>
 <:func> <2><2> <-><1><line>
-<rname><diamond>Cutout Kamone<line>
+<rname><diamond>Cutout Busy Platy<line>
 Construction complete.<line>
 <:end><line>
 <end>

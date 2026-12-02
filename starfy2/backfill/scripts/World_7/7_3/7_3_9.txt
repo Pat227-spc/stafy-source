@@ -29,7 +29,7 @@ C'mon, didn't you wanna fight!?<line>
 Hah! Did you really wanna get eaten that<line>
 badly!?<line>
 <:c><line>
-<redname><diamond>Younger Fork<line>
+<redname><diamond>Jr. Fork<line>
 Looks like we got ourselves a feast, bro!<line>
 <:c><line>
 <redname><diamond>Moe<line>

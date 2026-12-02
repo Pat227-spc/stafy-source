@@ -35,7 +35,7 @@ hurt!<line>
 <:c><line>
 <redname><diamond>Moe<line>
 Wait here! I'm gonna call that geezer,<line>
-Funazou!<line>
+Cletus Carp!<line>
 <:c><line>
 <wait><:sd><line>
 <:func> <4><line>
@@ -44,7 +44,7 @@ Funazou!<line>
 <:obj> <0> <1><1> <2> <-><3><2> <0><line>
 <:func> <3> <2><line>
 <:se><line>
-<rname><diamond>Funazou<line>
+<rname><diamond>Cletus Carp<line>
 <:obj> <2> <4><line>
 Waaah! Ressie, what happened to you!? Are<line>
 you ok!?<line>
@@ -55,7 +55,7 @@ They used my daughter as a shield... I<line>
 couldn't fight back<line>
 <:c><line>
 <:obj> <5> <0> <3><line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 <:obj> <2> <4><line>
 And then? What of the young lady?<line>
 <:c><line>
@@ -69,7 +69,7 @@ They took her with them... What do I do...?<line>
 Then all we gotta do is take her back!<line>
 Right, Starf'!?<line>
 <:c><line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 <:obj> <2> <4><line>
 That's right! With Detective Polmes here,<line>
 everything will be alright!<line>
@@ -114,7 +114,7 @@ I opened the door to that treasure I<line>
 found. My way of saying thanks.<line>
 <:c><line>
 <:obj> <5> <0> <3><line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 <:obj> <2> <4><line>
 Best of luck to you, Detective Polmes,<line>
 Moeston.<line>

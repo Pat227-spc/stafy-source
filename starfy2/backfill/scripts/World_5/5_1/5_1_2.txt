@@ -24,6 +24,6 @@
 <:func> <3> <2><line>
 The water's back to normal! Let's cross to<line>
 the other bank right away and go see<line>
-Orisu and the others.<line>
+Nutty and the others.<line>
 <end>
 

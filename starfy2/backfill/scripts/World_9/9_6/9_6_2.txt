@@ -21,19 +21,19 @@
 <:sd><line>
 <:func> <1> <1> <0><line>
 <:se><line>
-<rname><diamond>Funazou<line>
+<rname><diamond>Cletus Carp<line>
 Wahhh! Wh-what in the world!? A mustache<line>
 on my face!?<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 Ah, Detective Starlock! Suddenly this<line>
 mustache grew on my face!<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 What's that? Stache Virus? Stache-ccine?<line>
 It'll get rid of this thing!?<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 I beg of you, Detective, please find that<line>
 vaccine for me!<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 If the missus sees my face like this, she'll<line>
 have my hide...<line>
 <:c><line>
@@ -46,20 +46,20 @@ have my hide...<line>
 <:exit><line>
 <wait>:<1><line>
 <:func> <2><2> <-><1><line>
-<rname><diamond>Funazou<line>
+<rname><diamond>Cletus Carp<line>
 First that ghastly castle rises above the<line>
 mountains...<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 And then some miscreant causes trouble<line>
 by giving people these awful<line>
 mustaches...*mumble mumble*<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 Ah, Sir Starlock! I hope you find that<line>
 vaccine!<line>
 <:end><line>
 <wait>:<2><line>
 <:func> <2><2> <-><1><line>
-<rname><diamond>Funazou<line>
+<rname><diamond>Cletus Carp<line>
 I see you've brought the Stache-ccine!<line>
 Please, hurry and use it!<line>
 <wait><:sd><line>
@@ -71,17 +71,17 @@ Please, hurry and use it!<line>
 <:func> <3> <2><line>
 <:se><line>
 <:func> <1><8> <1> <5><2><line>
-<rname><diamond>Funazou<line>
+<rname><diamond>Cletus Carp<line>
 I-It's gooooone! *sigh* It's so nice to have<line>
 my old face back.<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 You have helped me once again! At one<line>
 point, I wondered what would've happened<line>
 to me!<line>
 <:end><line>
 <wait>:<3><line>
 <:func> <2><2> <-><1><line>
-<rname><diamond>Funazou<line>
+<rname><diamond>Cletus Carp<line>
 You really saved my hide, Detective. I<line>
 can't thank ya enough!<line>
 <:end><line>

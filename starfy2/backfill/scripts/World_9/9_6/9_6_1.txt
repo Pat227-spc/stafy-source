@@ -18,16 +18,16 @@
 <:sd><line>
 <:func> <1> <7> <0><line>
 <:se><line>
-<rname><diamond>Jiiyan<line>
+<rname><diamond>Jeeves<line>
 Fufufufu. A pleasure to meet you. You may<line>
-call me '<textcolor_d>Jiiyan<textcolor_0>'.<line>
-<redname><diamond>Jiiyan<line>
+call me '<textcolor_d>Jeeves<textcolor_0>'.<line>
+<redname><diamond>Jeeves<line>
 You have been very cruel to my dear<line>
 young master.<line>
-<redname><diamond>Jiiyan<line>
+<redname><diamond>Jeeves<line>
 But finally, the time is nigh for my revenge<line>
 upon you...<line>
-<redname><diamond>Jiiyan<line>
+<redname><diamond>Jeeves<line>
 Go, my 'Stache Virus'!!!<line>
 <wait><:func> <4><line>
 <:obj> <1> <0> <1><line>
@@ -36,15 +36,15 @@ Go, my 'Stache Virus'!!!<line>
 <:obj> <1> <6><line>
 [<wait_time> <1><8><0>]<line>
 <:obj> <1> <0> <3><line>
-<rname><diamond>Jiiyan<line>
+<rname><diamond>Jeeves<line>
 Fufufu... Behold my terrible virus.<line>
-<redname><diamond>Jiiyan<line>
+<redname><diamond>Jeeves<line>
 By now, your friends are surely suffering<line>
 terribly.<line>
-<redname><diamond>Jiiyan<line>
+<redname><diamond>Jeeves<line>
 The only way to remove this virus is via<line>
 the '<textcolor_d>Stache-ccine<textcolor_0>', however...<line>
-<redname><diamond>Jiiyan<line>
+<redname><diamond>Jeeves<line>
 Will you even be able to locate the<line>
 vaccines?<line>
 <:c><line>

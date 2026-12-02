@@ -50,10 +50,10 @@
 Hrm...! It's that fun-killing clam's friend!<line>
 You have some nerve to come here, hrm!<line>
 <redname><diamond>Puchi Ogura #3<line>
-Let's get 'em, Kiremoth! With your scales,<line>
+Let's get 'em, Tantrumoth! With your scales,<line>
 we'll confuse 'em and bruise 'em! Hrm!<line>
 <:c><line>
-<redname><diamond>Kiremoth<line>
+<redname><diamond>Tantrumoth<line>
 Moth moth! I'm on it, moth!<line>
 <:c><line>
 <wait><:sd><line>
@@ -75,7 +75,7 @@ So, you're just gonna keep coming back,<line>
 hrm? Fine, it's gonna end just like last time,<line>
 hrm.<line>
 <:c><line>
-<redname><diamond>Kiremoth<line>
+<redname><diamond>Tantrumoth<line>
 Moth moth! I'm on it, moth!<line>
 <:c><line>
 <wait><:sd><line>

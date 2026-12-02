@@ -16,7 +16,7 @@
 
 <:func> <2><2> <-><1><line>
 <rname><diamond>Bawss<line>
-Hey-Oh! It's been a while!<line>
+HEY-OH! It's been a while!<line>
 <redname><diamond>Bawss<line>
 Since you're here today, why don't I tell ya<line>
 somethin' nice!<line>

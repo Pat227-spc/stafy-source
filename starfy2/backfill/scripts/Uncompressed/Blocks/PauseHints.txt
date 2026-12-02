@@ -139,6 +139,19 @@ give them Jellata and Gellato's <textcolor_d>responses<textcolor_1>.<line>
 <end>
 
 
+//BLOCK #003b NAME:		Pause Screen Hints 4-2 Slippery Glacier (Pointer)
+//Added 2026-11-16 (pointer audit L22): slot was never translated (JP string at $6410E8, Tweeto the boat racer lives nearby)
+
+//POINTER #0 @ $2C6230 - STRING #0 @ $6410E8
+
+#WRITE(GBA,$2C6230)
+<line>
+I hear <textcolor_d>Tweeto<textcolor_1> the boat racer lives nearby!<line>
+Let's go pay him a visit!<line>
+<:end><line>
+<end>
+
+
 //BLOCK #004 NAME:		Pause Screen Hints Part 5 (Pointer)
 
 //POINTER #0 @ $2C6238 - STRING #0 @ $64114C
@@ -386,7 +399,7 @@ Puchi Ogura #7 throws at you!<line>
 //POINTER #0 @ $2C63F0 - STRING #0 @ $6418E0
 
 #WRITE(GBA,$2C63F0)
-Use th info Moe and Horun gave to you<line>
+Use the info Moe and Blowhorn gave to you<line>
 to find Puchi Ogura #7's weakpoint<line>
 and teach him a lesson!<line>
 <:end><line>
@@ -510,9 +523,9 @@ so you can cure them!<line>
 //POINTER #0 @ $2C64D0 - STRING #0 @ $641C58
 
 #WRITE(GBA,$2C64D0)
-Echigyoya and Puchi Ogura #10's evil plans<line>
+Swindlefin and Puchi Ogura #10's evil plans<line>
 are written on this <textcolor_d>secret message<textcolor_1>.<line>
-Deliver this to the other Kunoichi!<line>
+Deliver this to the other ninjas!<line>
 <:end><line>
 <end>
 
@@ -524,7 +537,7 @@ Deliver this to the other Kunoichi!<line>
 #WRITE(GBA,$2C64F0)
 <line>
 Master the secret art of<line>
-Master Croak's Dojo: the <textcolor_d>Ultra Star Spin<textcolor_1>!<line>
+Master Croak's Dojo, the <textcolor_d>Ultra Star Spin<textcolor_1>!<line>
 <:end><line>
 <end>
 
@@ -536,8 +549,8 @@ Master Croak's Dojo: the <textcolor_d>Ultra Star Spin<textcolor_1>!<line>
 #WRITE(GBA,$2C6510)
 #WRITE(GBA,$2C6520)
 <line>
-Echigyoya's up to something...<line>
-You have to warn the Kunoichi!<line>
+Swindlefin's up to something...<line>
+You have to warn the ninjas!<line>
 <:end><line>
 <end>
 
@@ -548,7 +561,7 @@ You have to warn the Kunoichi!<line>
 
 #WRITE(GBA,$2C6528)
 Use the shutters to catch that<line>
-super fast <textcolor_d>Chonmagyo<textcolor_1>!<line>
+super fast <textcolor_d>Topknotfin<textcolor_1>!<line>
 Ask Moe for a hint if you need one!<line>
 <:end><line>
 <end>
@@ -559,7 +572,7 @@ Ask Moe for a hint if you need one!<line>
 //POINTER #0 @ $2C6530 - STRING #0 @ $641DF4
 
 #WRITE(GBA,$2C6530)
-The bombs around the Kunoichi's home<line>
+The bombs around the ninjas' home<line>
 are set to blow!<line>
 You have to warn them, and fast!<line>
 <:end><line>
@@ -572,7 +585,7 @@ You have to warn them, and fast!<line>
 
 #WRITE(GBA,$2C6538)
 Chase after the wicked merchant,<line>
-<textcolor_d>Echigyoya<textcolor_1>, and stop him from<line>
+<textcolor_d>Swindlefin<textcolor_1>, and stop him from<line>
 detonating those bombs!<line>
 <:end><line>
 <end>
@@ -583,7 +596,7 @@ detonating those bombs!<line>
 //POINTER #0 @ $2C6540 - STRING #0 @ $641EA4
 
 #WRITE(GBA,$2C6540)
-Dodge the shurikens and catch Echigyoya!<line>
+Dodge the shurikens and catch Swindlefin!<line>
 <:end><line>
 <end>
 

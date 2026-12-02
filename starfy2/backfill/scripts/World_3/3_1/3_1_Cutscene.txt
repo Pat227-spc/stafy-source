@@ -50,13 +50,13 @@ fun? That's annoying, hrm.<line>
 [<wait_time> <1><8><0>]<line>
 <:func> <4><line>
 <redname><diamond>Puchi Ogura #3<line>
-Kiremoth, you're up hrm! These guys'll be<line>
+Tantrumoth, you're up hrm! These guys'll be<line>
 troublemakers, and it's all thanks to your<line>
 magic powder!<line>
 [<wait_time> <1><8><0>]<line>
 <:func> <4><line>
 <:c><line>
-<redname><diamond>Kiremoth<line>
+<redname><diamond>Tantrumoth<line>
 Mothmoth...! With my 'Vile Powder' these<line>
 kids'll become hooligans in no time flat,<line>
 moth!<line>

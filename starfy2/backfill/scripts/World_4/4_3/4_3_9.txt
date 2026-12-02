@@ -15,7 +15,7 @@
 #JMP(000000)
 
 <:func> <2><2> <-><1><line>
-<rname><diamond>Savako<line>
+<rname><diamond>Mackayla<line>
 Hello~? Misou~? Could you come by and<line>
 pick me up in your car~?<line>
 <:end><line>

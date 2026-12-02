@@ -71,12 +71,12 @@ Then it'll be super easy to catch him!<line>
 Alright, start talkin'! What're ya plannin' to<line>
 do with those 500 bombs?<line>
 <:c><line>
-<redname><diamond>Chonmagyo<line>
+<redname><diamond>Topknotfin<line>
 <:obj> <2> <4><line>
-I-I was only doin' what I was asked, gyo! By<line>
-Master Echigyoya...<line>
-<redname><diamond>Chonmagyo<line>
-W-well, the Kunoichi that live here are<line>
+I-I was only doin' what I was asked-fin! By<line>
+Master Swindlefin...<line>
+<redname><diamond>Topknotfin<line>
+W-well, the ninjas that live here are<line>
 hindrances so...<line>
 <:c><line>
 <wait><:obj> <1> <5> <2><line>
@@ -91,13 +91,13 @@ history!<line>
 Wait, so this is what he meant by<line>
 'preparations'! This is bad!!!<line>
 <:c><line>
-<redname><diamond>Chonmagyo<line>
+<redname><diamond>Topknotfin<line>
 <:obj> <2> <4><line>
-Master Echigyoya is in possession of the<line>
+Master Swindlefin is in possession of the<line>
 ignition switch for the bombs.<line>
-<redname><diamond>Chonmagyo<line>
-That's all I know-gyo! N-now, for my<line>
-escape-gyo!!!<line>
+<redname><diamond>Topknotfin<line>
+That's all I know-fin! N-now, for my<line>
+escape-fin!!!<line>
 <:c><line>
 <wait><:func> <1><8> <1> <7><5><line>
 <:obj> <2> <7> <8><0> <1><9><2> <2><0><line>

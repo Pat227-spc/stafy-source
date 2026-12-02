@@ -38,9 +38,9 @@ him?<line>
 :<1><0><line>
 <rname><diamond>Barrel Squid<line>
 Hey, just between you and me... which d'ya<line>
-think is tastier, ikayaki or takoyaki?<line>
+like more, grilled squid or octopus bites?<line>
 <redname><diamond>Barrel Squid<line>
-If you ask me, Ikayaki's WAY better, hands<line>
+If you ask me, squid's WAY better, hands<line>
 down!<line>
 <:end><line>
 <end>

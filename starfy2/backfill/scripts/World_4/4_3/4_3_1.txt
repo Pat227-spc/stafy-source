@@ -27,7 +27,7 @@ Located!<line>
 My Cutie Radar is goin' off like there's no<line>
 tomorrow!!!<line>
 <:c><line>
-<redname><diamond>Savako<line>
+<redname><diamond>Mackayla<line>
 <:obj> <2> <4><line>
 Please come down to the First<line>
 <textcolor_d>Balloon<textcolor_0> Race~ Everyone's welcome to join<line>
@@ -39,24 +39,24 @@ Balloon Race...? The heck is that- Wait no...<line>
 Excuse me, fair lady, what are you<line>
 referring to?<line>
 <:c><line>
-<redname><diamond>Savako<line>
+<redname><diamond>Mackayla<line>
 <:obj> <2> <4><line>
 What, you haven't heard of a race~? The<line>
 fastest Balloon wins you know~.<line>
-<redname><diamond>Savako<line>
+<redname><diamond>Mackayla<line>
 I've got a part-time job as, like, the race<line>
-queen~? I'm <textcolor_d>Savako<textcolor_0>~.<line>
+queen~? I'm <textcolor_d>Mackayla<textcolor_0>~.<line>
 <:c><line>
 <redname><diamond>Moe<line>
 <:obj> <1> <4><line>
 Sabako, huh? Wh-what's with the bored way<line>
 she talks...?<line>
 <:c><line>
-<redname><diamond>Savako<line>
+<redname><diamond>Mackayla<line>
 <:obj> <2> <4><line>
 Sa-VA-ko~! I want you to get it right next<line>
 time, okay~?<line>
-<redname><diamond>Savako<line>
+<redname><diamond>Mackayla<line>
 Ugh~, I gotta go or I'll get yelled at~.<line>
 Seeya~.<line>
 <:c><line>

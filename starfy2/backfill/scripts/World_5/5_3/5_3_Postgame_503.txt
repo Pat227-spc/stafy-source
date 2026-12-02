@@ -16,16 +16,16 @@
 
 [<wait_time> <1>]<line>
 <:func> <2><2> <-><1><line>
-<rname><diamond>Kamone<line>
+<rname><diamond>Busy Platy<line>
 Oh...? It's you, Starfy... Looks like you<line>
 don't need to help me anymore, huh?<line>
-<redname><diamond>Kamone<line>
+<redname><diamond>Busy Platy<line>
 The work on that construction site near<line>
 the river's already complete.<line>
-<redname><diamond>Kamone<line>
+<redname><diamond>Busy Platy<line>
 Huh? Did I really work there, you ask? O-of<line>
 course I did!<line>
-<redname><diamond>Kamone<line>
+<redname><diamond>Busy Platy<line>
 Why would you ask such a thing...mumble<line>
 mumble<line>
 <:end><line>

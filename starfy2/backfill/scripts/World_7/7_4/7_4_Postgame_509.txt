@@ -16,10 +16,10 @@
 
 [<wait_time> <1>]<line>
 <:func> <2><2> <-><1><line>
-<rname><diamond>Horun<line>
+<rname><diamond>Blowhorn<line>
 Starfy! You're not trying to force your<line>
 way through the <textcolor_d>beams<textcolor_0>, are you?<line>
-<redname><diamond>Horun<line>
+<redname><diamond>Blowhorn<line>
 No use, no use! I tried that too, and I got<line>
 burned...<line>
 <:end><line>

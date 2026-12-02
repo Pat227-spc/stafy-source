@@ -47,7 +47,7 @@ while riding the Sea Skater.<line>
 
 #WRITE(GBA,$2C6EA0)
 Part 2 of the Pufftop outfit.<line>
-Everyone wears these to<line>
+Wooden sandals worn at<line>
 summer festivals.<line>
 <:end><line>
 <end>
@@ -142,7 +142,7 @@ like the sea...<line>
 //POINTER #14 @ $2C6EC8 - STRING #14 @ $63B8D0
 
 #WRITE(GBA,$2C6EC8)
-This is a cute,<line>
+This is a cute<line>
 and slightly girly Hairband.<line>
 <:end><line>
 <end>
@@ -151,9 +151,9 @@ and slightly girly Hairband.<line>
 //POINTER #15 @ $2C6ECC - STRING #15 @ $63B90C
 
 #WRITE(GBA,$2C6ECC)
-These allow smooth cruising<line>
-on roads and public areas.<line>
-However, avoid crashing.<line>
+These allow smooth<line>
+cruising on roads and public<line>
+areas. But avoid crashing.<line>
 <:end><line>
 <end>
 
@@ -200,9 +200,9 @@ the spacesuit.<line>
 //POINTER #20 @ $2C6EE0 - STRING #20 @ $63BA64
 
 #WRITE(GBA,$2C6EE0)
-Part 2 of the Sengoku<line>
-Outfit. Scare your enemies<line>
-with the helmet's decor!<line>
+Part 2. Scare enemies<line>
+with its decor! It's from<line>
+the Warring States era.<line>
 <:end><line>
 <end>
 
@@ -210,8 +210,8 @@ with the helmet's decor!<line>
 //POINTER #21 @ $2C6EE4 - STRING #21 @ $63BAA4
 
 #WRITE(GBA,$2C6EE4)
-With this, you won't miss<line>
-a thing, no matter how small!<line>
+With this you won't miss<line>
+a thing no matter how small!<line>
 <:end><line>
 <end>
 
@@ -240,7 +240,7 @@ feminine wig!<line>
 #WRITE(GBA,$2C6EF0)
 Part 2 of the Daimyo<line>
 Outfit. Don't be a cruel<line>
-enforcer now, you hear?<line>
+enforcer now. You hear?<line>
 <:end><line>
 <end>
 
@@ -317,9 +317,9 @@ with 70's flair!<line>
 //POINTER #33 @ $2C6F14 - STRING #33 @ $63BDB0
 
 #WRITE(GBA,$2C6F14)
-Are you good at kendo?<line>
-If you got the spirit, that's<line>
-more than enough!<line>
+Kendo is Japanese fencing.<line>
+Are you good at it? Got the<line>
+spirit? That's enough!<line>
 <:end><line>
 <end>
 
@@ -339,7 +339,7 @@ of the Sea!<line>
 #WRITE(GBA,$2C6F1C)
 What clothes do you think<line>
 would go well with this<line>
-shiny, gold-plated crown?<line>
+shiny gold-plated crown?<line>
 <:end><line>
 <end>
 
@@ -417,7 +417,7 @@ you'll even get some fans!<line>
 //POINTER #43 @ $2C6F3C - STRING #43 @ $63C050
 
 #WRITE(GBA,$2C6F3C)
-It's made out of plastic,<line>
+It's made out of plastic<line>
 so it doesn't smell.<line>
 <:end><line>
 <end>
@@ -426,7 +426,7 @@ so it doesn't smell.<line>
 //POINTER #44 @ $2C6F40 - STRING #44 @ $63C084
 
 #WRITE(GBA,$2C6F40)
-A traditional 4,000 year<line>
+A traditional 4000-year-<line>
 old wig with a symbol that<line>
 means "middle" attached.<line>
 <:end><line>

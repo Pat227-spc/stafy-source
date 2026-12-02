@@ -21,8 +21,8 @@
 <:se><line>
 <:obj> <1> <0> <4><line>
 <rname><diamond>Ressie<line>
-Yo. Sorry my daughter... Savako caused ya<line>
-so much trouble the other day.<line>
+Yo. Sorry my daughter... Mackayla caused<line>
+ya so much trouble the other day.<line>
 <:obj> <1> <0> <3><line>
 <wait><:obj> <1> <0> <4><line>
 <rname><diamond>Ressie<line>

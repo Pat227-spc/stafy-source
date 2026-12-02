@@ -47,7 +47,7 @@ dropped a very important jar...<introcode><line>
 [<x_pos> <1><9>]<line>
 And the villain who was sealed<line>
 [<x_pos> <4><0>]<line>
-inside of the Jar,<line>
+inside of the jar,<line>
 [<wait_time> <1><0>]<line>
 [<y_pos> <3><4>]<line>
 [<x_pos> <1><6><5>]<line>

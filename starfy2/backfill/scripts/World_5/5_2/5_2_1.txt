@@ -90,7 +90,7 @@ the water!<line>
 Thank mew, guys!<line>
 <redname><diamond>Shurikit<line>
 That reminds me... Are mew guys the ones<line>
-<textcolor_d>Orisu<textcolor_0> mentioned?<line>
+<textcolor_d>Nutty<textcolor_0> mentioned?<line>
 <redname><diamond>Shurikit<line>
 Purrfect timing! As thanks, I'll teach<line>
 mew my special skill!<line>

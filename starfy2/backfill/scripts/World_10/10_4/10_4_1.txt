@@ -20,11 +20,11 @@
 <:func> <1> <1> <0><line>
 <:se><line>
 <rname><diamond>Moe<line>
-Accordin' to my info, those Kunoichi ladies<line>
+Accordin' to my info, those ninja ladies<line>
 should be around here!<line>
 <redname><diamond>Moe<line>
 We gotta find em' and tell them that<line>
-Echigyoya's up to somethin'!<line>
+Swindlefin's up to somethin'!<line>
 <:c><line>
 <wait><:sd><line>
 <:func> <4><line>
@@ -36,8 +36,8 @@ Echigyoya's up to somethin'!<line>
 <wait>:<1><line>
 <:func> <2><2> <-><1><line>
 <rname><diamond>Moe<line>
-We gotta find those Kunoichi ladies and<line>
-tell 'em what Echigyoya's got up his sleeve.<line>
+We gotta find those ninja ladies and<line>
+tell 'em what Swindlefin's got up his sleeve.<line>
 <redname><diamond>Moe<line>
 If we don't hurry, somethin' bad could<line>
 happen!<line>

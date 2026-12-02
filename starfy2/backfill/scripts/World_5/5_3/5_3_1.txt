@@ -22,16 +22,16 @@
 <:sd><line>
 <:func> <1> <1><line>
 <:se><line>
-<rname><diamond>Kamone<line>
+<rname><diamond>Busy Platy<line>
 You're Starfy, aren't you...? I know I was<line>
 supposed to help you but...<line>
-<redname><diamond>Kamone<line>
+<redname><diamond>Busy Platy<line>
 Look, my job just ended and I'm really<line>
 tired, you know...?<line>
-<redname><diamond>Kamone<line>
+<redname><diamond>Busy Platy<line>
 Sorry, but here, use this bomb to get to<line>
 the bottom of this room...<line>
-<redname><diamond>Kamone<line>
+<redname><diamond>Busy Platy<line>
 Oh...and if you need more bombs, just come<line>
 talk to me and I'll give you more...<line>
 <:c><line>
@@ -43,13 +43,13 @@ talk to me and I'll give you more...<line>
 <:exit><line>
 <wait>:<1><line>
 <:func> <2><2> <-><1><line>
-<rname><diamond>Kamone<line>
+<rname><diamond>Busy Platy<line>
 Oh...and if you need more bombs, just come<line>
 talk to me and I'll give you more...<line>
 <:end><line>
 <wait>:<2><line>
 <:func> <2><2> <-><1><line>
-<rname><diamond>Kamone<line>
+<rname><diamond>Busy Platy<line>
 Oh...you need more bombs...? *Sigh* here<line>
 you go...<line>
 <:flagoff> <5><3><1><1><line>
@@ -62,7 +62,7 @@ you go...<line>
 <:exit><line>
 <wait>:<3><line>
 <:func> <2><2> <-><1><line>
-<rname><diamond>Kamone<line>
+<rname><diamond>Busy Platy<line>
 Oh...the path's clear now... Another one of<line>
 my jobs is done now...<line>
 <:end><line>

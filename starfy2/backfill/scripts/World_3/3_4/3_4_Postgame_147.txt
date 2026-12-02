@@ -31,14 +31,14 @@
 <:if> <1><0><0><0> <go> <1><line>
 <:flagon> <1><0><0><0><line>
 <:if> <1><5><1><8><0> <go> <2><line>
-<rname><diamond>Kiremoth<line>
+<rname><diamond>Tantrumoth<line>
 Moth moth! You're back again, moth!!!<line>
 <:c><line>
 <redname><diamond>Puchi Ogura #3<line>
-Alright, Kiremoth! Let's get him, hrm!<line>
+Alright, Tantrumoth! Let's get him, hrm!<line>
 <:end><line>
 <wait>:<1><line>
-<rname><diamond>Kiremoth<line>
+<rname><diamond>Tantrumoth<line>
 You're weak, Starfy! Weak, moth!<line>
 <:c><line>
 <redname><diamond>Puchi Ogura #3<line>
@@ -46,7 +46,7 @@ That's right! Now one more time! Let's get<line>
 him, hrm!<line>
 <:end><line>
 <wait>:<2><line>
-<rname><diamond>Kiremoth<line>
+<rname><diamond>Tantrumoth<line>
 Rgh!!! One more round, moth!<line>
 <:c><line>
 <redname><diamond>Puchi Ogura #3<line>

@@ -19,19 +19,19 @@
 <:func> <2><2> <-><1><line>
 <:flagon> <1><0><0><1><line>
 <:se><line>
-<rname><diamond>Chonmagyo<line>
+<rname><diamond>Topknotfin<line>
 Ah!!! Starfy! Thanks to you, our business<line>
-went belly-up-gyo!<line>
-<redname><diamond>Chonmagyo<line>
-What're you gonna do about it-gyo!? Take<line>
+went belly-up-fin!<line>
+<redname><diamond>Topknotfin<line>
+What're you gonna do about it-fin!? Take<line>
 responsibility and get Pufftop to hire<line>
-us-gyo!!<line>
+us-fin!!<line>
 <:end><line>
 <wait>:<1><line>
 <:func> <2><2> <-><1><line>
-<rname><diamond>Chonmagyo<line>
+<rname><diamond>Topknotfin<line>
 Findin' a new job this time of year is<line>
-rough-gyo...<line>
+rough-fin...<line>
 <:end><line>
 <end>
 

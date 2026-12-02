@@ -16,7 +16,7 @@
 
 <:func> <2><2> <-><1><line>
 The biggest crisis at Torrential Falls!!!<line>
-That crooked merchant <textcolor_d>Echigyoya<textcolor_0> is<line>
+That crooked merchant <textcolor_d>Swindlefin<textcolor_0> is<line>
 unforgivable!!<line>
 <:end><line>
 <end>

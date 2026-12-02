@@ -22,20 +22,20 @@
 <:func> <6> <3><line>
 <:se><line>
 <:obj> <1> <4><line>
-<rname><diamond>Orisu<line>
+<rname><diamond>Nutty<line>
 Ah, Starfy! Thanks so much!<line>
-<redname><diamond>Orisu<line>
-Look, Korisu! These guys became our<line>
+<redname><diamond>Nutty<line>
+Look, Hazel! These guys became our<line>
 'bridge of love' and brought us back<line>
 together!<line>
 <:c><line>
 <wait><:obj> <2> <4><line>
-<rname><diamond>Korisu<line>
+<rname><diamond>Hazel<line>
 Well, <textcolor_d><heart><textcolor_0><line>
 [<wait_time> <3><0>]<line>
 ...you went through all that trouble for<line>
 the sake of our love!<line>
-<redname><diamond>Korisu<line>
+<redname><diamond>Hazel<line>
 Our love is blessed after all! <textcolor_d><heart><textcolor_0><line>
 <:c><line>
 <wait><:obj> <3> <4><line>
@@ -46,23 +46,23 @@ Ridiculous... Like I'd do anything for you<line>
 two...<line>
 <:c><line>
 <wait><:obj> <2> <4><line>
-<rname><diamond>Korisu<line>
+<rname><diamond>Hazel<line>
 Huh?<line>
 [<wait_time> <3><0>]<line>
 Who's this ugly clam?<line>
 <:c><line>
 <wait><:obj> <1> <4><line>
-<rname><diamond>Orisu<line>
+<rname><diamond>Nutty<line>
 Hey, be nice...<line>
 [<wait_time> <3><0>]<line>
 Anyway, this is you guys' first time in this<line>
 forest, right?<line>
-<redname><diamond>Orisu<line>
+<redname><diamond>Nutty<line>
 It'll be difficult to navigate the forest<line>
 without the help of our friends' skills!<line>
 <:c><line>
 <wait><:obj> <2> <4><line>
-<rname><diamond>Korisu<line>
+<rname><diamond>Hazel<line>
 Especially for ugly over there!<line>
 <:c><line>
 <wait><:obj> <3> <4><line>
@@ -70,7 +70,7 @@ Especially for ugly over there!<line>
 Why you...!<line>
 <:c><line>
 <wait><:obj> <1> <4><line>
-<rname><diamond>Orisu<line>
+<rname><diamond>Nutty<line>
 S-so, I'll go ask my friends in the forest to<line>
 lend you a hand!<line>
 <:c><line>
@@ -95,15 +95,15 @@ Let's get a move on! I'll go on ahead!<line>
 <wait>:<1><line>
 <:func> <2><2> <-><1><line>
 <:obj> <1> <4><line>
-<rname><diamond>Orisu<line>
+<rname><diamond>Nutty<line>
 If you see any of my friends, you should<line>
 definitely talk to them!<line>
 <:c><line>
 <wait><:obj> <2> <4><line>
-<rname><diamond>Korisu<line>
+<rname><diamond>Hazel<line>
 Oh, Starfy! Could you tell that clam<line>
 something for me?<line>
-<redname><diamond>Korisu<line>
+<redname><diamond>Hazel<line>
 Don't be jealous of other couples, just<line>
 because you don't have a girlfriend! It<line>
 makes you look lame!<line>

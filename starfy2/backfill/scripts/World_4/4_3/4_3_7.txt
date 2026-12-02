@@ -24,11 +24,11 @@
 YEAH! Starfy, you turned it around and<line>
 won!!!<line>
 <:c><line>
-<redname><diamond>Savako<line>
+<redname><diamond>Mackayla<line>
 <:obj> <3> <4><line>
 And the winner is Contestant Starfy~!<line>
 Please collect your prize.~<line>
-<redname><diamond>Savako<line>
+<redname><diamond>Mackayla<line>
 <:obj> <3> <4><line>
 Please go through the door below~.......Ugh,<line>
 what a drag...<line>

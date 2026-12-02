@@ -19,25 +19,25 @@
 <:func> <2><2> <-><1><line>
 <:flagon> <1><0><0><1><line>
 <:se><line>
-<rname><diamond>Ogyon<line>
+<rname><diamond>Molly Mist<line>
 Greetings, Lord Starfy. It truly has been<line>
 too long.<line>
-<redname><diamond>Ogyon<line>
+<redname><diamond>Molly Mist<line>
 For lending us your cooperation in foiling<line>
-Echigyoya's plot...<line>
-<redname><diamond>Ogyon<line>
-We, the Kunoichi clan, offer you our<line>
+Swindlefin's plot...<line>
+<redname><diamond>Molly Mist<line>
+We, the ninja clan, offer you our<line>
 sincerest gratitude.<line>
 <:end><line>
 <wait>:<1><line>
 <:func> <2><2> <-><1><line>
-<rname><diamond>Ogyon<line>
+<rname><diamond>Molly Mist<line>
 The clan members have discussed what<line>
-Echigyoya's punishment should be.<line>
-<redname><diamond>Ogyon<line>
+Swindlefin's punishment should be.<line>
+<redname><diamond>Molly Mist<line>
 As punishment, we're having him pick up all<line>
 the litter around Loch Ress.<line>
-<redname><diamond>Ogyon<line>
+<redname><diamond>Molly Mist<line>
 It's what they call 'volunteering' in a<line>
 foreign tongue.<line>
 <:end><line>

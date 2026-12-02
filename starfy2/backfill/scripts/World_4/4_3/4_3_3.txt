@@ -26,7 +26,7 @@
 You idiot, you're LATE!!! The race started<line>
 without you!<line>
 <:c><line>
-<redname><diamond>Savako<line>
+<redname><diamond>Mackayla<line>
 <:obj> <3> <4><line>
 We have a new world record~! Halo<line>
 finishes in 60 seconds~!<line>
@@ -35,7 +35,7 @@ finishes in 60 seconds~!<line>
 <:obj> <4> <4><line>
 Ahhh! Darling, you were amazing!!!<line>
 <:c><line>
-<redname><diamond>Savako<line>
+<redname><diamond>Mackayla<line>
 <:obj> <3> <4><line>
 Is there anyone else taking part in the<line>
 race~?<line>
@@ -45,7 +45,7 @@ race~?<line>
 Wait a sec! He's right here! Get a move on,<line>
 Starf'!<line>
 <:c><line>
-<redname><diamond>Savako<line>
+<redname><diamond>Mackayla<line>
 <:obj> <3> <4><line>
 In that case, when you're ready, please<line>
 enter through the door on the left~.<line>

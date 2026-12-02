@@ -648,14 +648,14 @@ you're the youngest!<end>
 
 #WRITE(GBA,$2D2B58)
 Looks like this guy's favorite<linealt>
-food is Ganmodoki Oden...<end>
+food is a big bowl of chili...<end>
 
 
 //POINTER #89 @ $2D2B5C - STRING #89 @ $2CD1C8
 
 #WRITE(GBA,$2D2B5C)
 *sigh* I remember when mom made<linealt>
-Oden... It was so good... *sniffle*<end>
+chili... It was so good... *sniffle*<end>
 
 
 //POINTER #90 @ $2D2B60 - STRING #90 @ $2CD210
@@ -907,7 +907,7 @@ body to boot!<end>
 
 #WRITE(GBA,$2D2BE4)
 However, I must apologize,<linealt>
-Savako...<linealt>
+Mackayla...<linealt>
 My heart belongs to Ruby!<end>
 
 
@@ -2505,15 +2505,16 @@ you, it gets super hard to move.<end>
 //POINTER #335 @ $2D2F34 - STRING #335 @ $2D0AB4
 
 #WRITE(GBA,$2D2F34)
-I like to call 'em<linealt>
-Konaki-jiji instead.<end>
+I call 'em Crybaby Clingers<linealt>
+when nobody's lookin'.<end>
 
 
 //POINTER #336 @ $2D2F38 - STRING #336 @ $2D0AE8
 
 #WRITE(GBA,$2D2F38)
-Funazou runs a Manju Shop and is<linealt>
-a pretty good guy all around.<end>
+Cletus Carp runs a bakery<linealt>
+and is a pretty good guy<linealt>
+all around.<end>
 
 
 //POINTER #337 @ $2D2F3C - STRING #337 @ $2D0B14
@@ -2535,7 +2536,7 @@ trouble with his daughter.<end>
 
 #WRITE(GBA,$2D2F44)
 What a sentimental dad...<linealt>
-But, I wonder what Savako's mom<linealt>
+But, I wonder what Mackayla's mom<linealt>
 looks like?...<end>
 
 
@@ -2797,23 +2798,22 @@ There's a lecture waitin' for you!<end>
 //POINTER #374 @ $2D2FD0 - STRING #374 @ $2D1438
 
 #WRITE(GBA,$2D2FD0)
-That hairstyle they've got goin'<linealt>
-on's called a chonmage.<linealt>
-That's how they got their name!<end>
+They've got topknots on their<linealt>
+heads, so they're Topknotfins.<end>
 
 
 //POINTER #375 @ $2D2FD4 - STRING #375 @ $2D1468
 
 #WRITE(GBA,$2D2FD4)
-So if they didn't have hair,<linealt>
-would they not have names?<end>
+Couldn't they come up with a<linealt>
+better name than that...?<end>
 
 
 //POINTER #376 @ $2D2FD8 - STRING #376 @ $2D14A0
 
 #WRITE(GBA,$2D2FD8)
-This is the peacekeeping Kunoichi<linealt>
-of justice: Ogyon Kagerou.<end>
+This is the peacekeeping ninja<linealt>
+of justice, Molly Mist.<end>
 
 
 //POINTER #377 @ $2D2FDC - STRING #377 @ $2D14DC
@@ -2827,8 +2827,9 @@ feels so fake...<end>
 //POINTER #378 @ $2D2FE0 - STRING #378 @ $2D151C
 
 #WRITE(GBA,$2D2FE0)
-Fun fact: Ocean Sunfish can lay<linealt>
-hundreds of eggs at a time.<end>
+Fun fact! Ocean sunfish can lay<linealt>
+hundreds of millions of eggs<linealt>
+at a time.<end>
 
 
 //POINTER #379 @ $2D2FE4 - STRING #379 @ $2D1564
@@ -3498,7 +3499,8 @@ flying in the sky like that.<end>
 
 #WRITE(GBA,$2D314C)
 There are always more of these<linealt>
-guys after an Obon Festival...<end>
+guys after Obon,<linealt>
+Japan's summer festival...<end>
 
 
 //POINTER #470 @ $2D3150 - STRING #470 @ $2D2978
@@ -3509,7 +3511,7 @@ HEY, THIS AIN'T LIFTWISP!<end>
 
 //POINTER #470 @ $2D3154 - STRING #470 @ $2D29C4
 
-#WRITE(GBA,$2D2154)
+#WRITE(GBA,$2D3154)
 Is this guy copying Liftwisp!?<linealt>
 You could get sued for that!<end>
 

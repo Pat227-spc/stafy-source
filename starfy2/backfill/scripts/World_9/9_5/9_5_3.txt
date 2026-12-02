@@ -19,28 +19,28 @@
 <:sd><line>
 <:func> <1> <1> <0><line>
 <:se><line>
-<rname><diamond>Funazou<line>
+<rname><diamond>Cletus Carp<line>
 Oh, Detective! I wanted to thank you for<line>
 your help. I too am looking for Ressie's<line>
 daughter...Hm?<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 I can't believe it! That phone! It's the Pearl<line>
 Pink Seabream <textcolor_d><heart><textcolor_0> 808!<line>
 <wait><:func> <1><8> <1> <7><1><line>
 <:obj> <2> <2> <1><line>
-<rname><diamond>Funazou<line>
+<rname><diamond>Cletus Carp<line>
 It's a super-rare model! I'm a real phone<line>
 nut, y'see.<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 I pined for it, but t'was a 'Girls Only Color'.<line>
 Men weren't allowed to get it.<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 Not to mention that only three of them<line>
 were available for purchase.<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 I believe Ms. Moon has one, and another is<line>
 in the hands of Ms. Lovely.<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 I would have never thought the last one<line>
 was in your possession, Detective.<line>
 <:c><line>
@@ -56,20 +56,20 @@ was in your possession, Detective.<line>
 <:func> <2><2> <-><1><line>
 <:func> <1><8> <1> <7><1><line>
 <:obj> <2> <2> <1><line>
-<rname><diamond>Funazou<line>
+<rname><diamond>Cletus Carp<line>
 That's the Pearl Pink Seabream <textcolor_d><heart><textcolor_0> 808!<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 It was a 'Girls Only Color', so unfortunately<line>
 I could not acquire it.<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 There are only 3 in the entire world.<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 I believe Ms. Moon has one, and another is<line>
 in the hands of Ms. Lovely.<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 For the Detective to have the last one...<line>
 Wow...<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 Hm? But ain't the Detective a boy too...?<line>
 <:c><line>
 <wait><:sd><line>

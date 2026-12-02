@@ -39,7 +39,7 @@ you to a pulp!<line>
 <:obj> <1> <1><0> <2> <0><line>
 <:obj> <1> <7> <9><8> <6><4> <4><0><line>
 [<wait_time> <8><0>]<line>
-<rname><diamond>Numan<line>
+<rname><diamond>Marsha<line>
 It's time to release all my pent up anger<line>
 from last time! Kwekwekwe!!!<line>
 <:c><line>
@@ -64,7 +64,7 @@ times we fight!<line>
 <:obj> <1> <1><0> <2> <0><line>
 <:obj> <1> <7> <9><8> <6><4> <4><0><line>
 [<wait_time> <8><0>]<line>
-<rname><diamond>Numan<line>
+<rname><diamond>Marsha<line>
 How many times are you going to let me<line>
 vent my frustrations? Kwekwekwe!<line>
 <:c><line>
@@ -83,7 +83,7 @@ this blemish... I'll thrash you!!!<line>
 <:obj> <1> <1><0> <2> <0><line>
 <:obj> <1> <7> <9><8> <6><4> <4><0><line>
 [<wait_time> <8><0>]<line>
-<rname><diamond>Numan<line>
+<rname><diamond>Marsha<line>
 It's time to relieve my pent up aggression<line>
 from last time and the time before that!<line>
 Kwekwekwe!<line>

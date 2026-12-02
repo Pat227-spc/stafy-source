@@ -22,7 +22,7 @@
 <:se><line>
 <rname><diamond>Moe<line>
 Looks like you gotta use both the Potty<line>
-Boats AND Ginjis to get around.<line>
+Boats AND Anemontys to get around.<line>
 <redname><diamond>Moe<line>
 Make sure ya don't get lost, Starf'!<line>
 <:end><line>

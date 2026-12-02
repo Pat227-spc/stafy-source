@@ -19,24 +19,24 @@
 <:sd><line>
 <:flagon> <1><0><0><0><line>
 <:se><line>
-<rname><diamond>Savako<line>
+<rname><diamond>Mackayla<line>
 Hello~? Oh, it's you Papa~ Hm... Sure, I'll<line>
 come home~<line>
-<redname><diamond>Savako<line>
+<redname><diamond>Mackayla<line>
 Seeya later~ Bye byeeeee~ *click*<line>
-<redname><diamond>Savako<line>
+<redname><diamond>Mackayla<line>
 Ugh, my old man just never shuts up, does<line>
 he~? Did something happen recently~?<line>
 <:end><line>
 <wait>:<1><line>
 <:func> <2><2> <-><1><line>
-<rname><diamond>Savako<line>
+<rname><diamond>Mackayla<line>
 Hey, Starfy~, do you know any good part<line>
 time jobs~?<line>
-<redname><diamond>Savako<line>
+<redname><diamond>Mackayla<line>
 Lovely's Shop is selling this Perfect Make<line>
 Up set I really~ want~<line>
-<redname><diamond>Savako<line>
+<redname><diamond>Mackayla<line>
 ...But those prices are way too high~<line>
 <:end><line>
 <end>

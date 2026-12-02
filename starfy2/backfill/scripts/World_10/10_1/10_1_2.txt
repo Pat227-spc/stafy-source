@@ -30,22 +30,22 @@
 <:obj> <1> <4><line>
 Hey lady, you alright!? Keep it together!<line>
 <:c><line>
-<redname><diamond>Ogyon<line>
+<redname><diamond>Molly Mist<line>
 <:obj> <2> <4><line>
 I-I am the Sea's peacebringer and<line>
-protector...the kunoichi, <textcolor_d>Ogyon<textcolor_0> Kagerou.<line>
-<redname><diamond>Ogyon<line>
+protector...the ninja, <textcolor_d>Molly Mist<textcolor_0>.<line>
+<redname><diamond>Molly Mist<line>
 You two are the warriors I have been<line>
 waiting for. I ask unto you a request...<line>
 <wait><:func> <1><8> <1> <7><1><line>
 <:obj> <3> <2> <1><line>
-<rname><diamond>Ogyon<line>
+<rname><diamond>Molly Mist<line>
 I want you to deliver this '<textcolor_d>secret message<textcolor_0>'<line>
 to a colleague of mine.<line>
-<redname><diamond>Ogyon<line>
+<redname><diamond>Molly Mist<line>
 Within this important letter lie the heinous<line>
-plans of '<textcolor_d>Echigyoya<textcolor_0>'.<line>
-<redname><diamond>Ogyon<line>
+plans of '<textcolor_d>Swindlefin<textcolor_0>'.<line>
+<redname><diamond>Molly Mist<line>
 It was one stormy day...<line>
 <:c><line>
 <wait><:sd><line>
@@ -57,15 +57,15 @@ It was one stormy day...<line>
 <:func> <3> <2> <0><line>
 <:func> <3> <1> <3><line>
 <:se><line>
-<rname><diamond>Ogyon<line>
+<rname><diamond>Molly Mist<line>
 <:obj> <2> <4><line>
-Echigyoya is working alongside '<textcolor_d>Puchi<line>
+Swindlefin is working alongside '<textcolor_d>Puchi<line>
 Ogura #10<textcolor_0>'...<line>
 <:c><line>
-<redname><diamond>Ogyon<line>
+<redname><diamond>Molly Mist<line>
 And they are planning the domination of<line>
 the Sea.<line>
-<redname><diamond>Ogyon<line>
+<redname><diamond>Molly Mist<line>
 Hurry now, we don't have time to lose! Will<line>
 you please deliver that letter?<line>
 <:c><line>
@@ -74,11 +74,11 @@ you please deliver that letter?<line>
 W-well, I couldn't refuse the request of a<line>
 lady...<line>
 <:c><line>
-<redname><diamond>Ogyon<line>
+<redname><diamond>Molly Mist<line>
 <:obj> <2> <4><line>
 I am in your debt. My colleague's name is<line>
-'<textcolor_d>Ogyan<textcolor_0> Hagerou'. They look just as I do.<line>
-<redname><diamond>Ogyon<line>
+'<textcolor_d>Mellie Mest<textcolor_0>'. They look just as I do.<line>
+<redname><diamond>Molly Mist<line>
 Once again, I am extremely grateful for<line>
 your assistance...<line>
 <:c><line>
@@ -100,16 +100,16 @@ You received the item <textcolor_d>Secret Message<textcolor_0>!<line>
 <:exit><line>
 <wait>:<1><line>
 <:func> <2><2> <-><1><line>
-<rname><diamond>Ogyon<line>
+<rname><diamond>Molly Mist<line>
 Due to my injuries, I unfortunately cannot<line>
 perform my duties...<line>
-<redname><diamond>Ogyon<line>
+<redname><diamond>Molly Mist<line>
 Lord Starfy, I implore you to do what I<line>
 cannot.<line>
-<redname><diamond>Ogyon<line>
-My colleague's name is '<textcolor_d>Ogyan<textcolor_0> Hagerou'. We<line>
-are both Kunoichi.<line>
-<redname><diamond>Ogyon<line>
+<redname><diamond>Molly Mist<line>
+My colleague's name is '<textcolor_d>Mellie Mest<textcolor_0>'. We<line>
+are both ninjas.<line>
+<redname><diamond>Molly Mist<line>
 I would like you to deliver that '<textcolor_d>secret<line>
 message<textcolor_0>' to her. Many thanks.<line>
 <:end><line>

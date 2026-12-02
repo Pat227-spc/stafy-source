@@ -19,28 +19,28 @@
 <:if> <5><4><0><0> <go> <1><line>
 <:func> <2><2> <-><1><line>
 <:flagon> <5><4><0><0><line>
-<rname><diamond>Cutout Kamone<line>
+<rname><diamond>Cutout Busy Platy<line>
 Due to construction work, many bombs<line>
 have been placed before you<line>
-<redname><diamond>Cutout Kamone<line>
+<redname><diamond>Cutout Busy Platy<line>
 If you run out of bombs, please see<line>
-construction supervisor <textcolor_d>Kamone<textcolor_0>...<line>
-<redname><diamond>Cutout Kamone<line>
+construction supervisor <textcolor_d>Busy Platy<textcolor_0>...<line>
+<redname><diamond>Cutout Busy Platy<line>
 'Ah... Since I'm not there, talk to this<line>
 cutout if you need more bombs.'<line>
 <:end><line>
 <wait>:<1><line>
 <:func> <2><2> <-><1><line>
-<rname><diamond>Cutout Kamone<line>
+<rname><diamond>Cutout Busy Platy<line>
 If you run out of bombs, please see<line>
-construction supervisor <textcolor_d>Kamone<textcolor_0>...<line>
-<redname><diamond>Cutout Kamone<line>
+construction supervisor <textcolor_d>Busy Platy<textcolor_0>...<line>
+<redname><diamond>Cutout Busy Platy<line>
 'Ah... Since I'm not there, talk to this<line>
 cutout if you need more bombs.'<line>
 <:end><line>
 <wait>:<2><line>
 <:func> <2><2> <-><1><line>
-<rname><diamond>Cutout Kamone<line>
+<rname><diamond>Cutout Busy Platy<line>
 Oh...you need more bombs...? *Sigh* here<line>
 you go...<line>
 <:c><line>
@@ -52,7 +52,7 @@ you go...<line>
 <:exit><line>
 <wait>:<3><line>
 <:func> <2><2> <-><1><line>
-<rname><diamond>Cutout Kamone<line>
+<rname><diamond>Cutout Busy Platy<line>
 Construction Work, Complete<line>
 <:end><line>
 <end>

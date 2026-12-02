@@ -19,42 +19,42 @@
 <:sd><line>
 <:flagon> <9><4><0><4><line>
 <:se><line>
-<rname><diamond>Funazou<line>
+<rname><diamond>Cletus Carp<line>
 D-Detective Starlock! W-W-We have a<line>
 situation!<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 I received this letter a little while ago, and<line>
 I rushed over here to find you!<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 Is it fine if I read it? *ahem* 'To the<line>
 Half-Witted Detective'...<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 'I'm the one who kidnapped Ressie's<line>
 daughter! Yay! Woohoo!'<line>
-<redname><diamond>Funazou<line>
-'I hid her where the <textcolor_d>Buyoyons<textcolor_0> are. Try and<line>
+<redname><diamond>Cletus Carp<line>
+'I hid her where the <textcolor_d>Doughboys<textcolor_0> are. Try and<line>
 get her back if you can!'<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 'Best of luck to you, Detective... from<line>
 Puchi Ogura #9'... that's the end of the<line>
 letter.<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 A-a child of Ogura's!? This is horrible! I<line>
 feel sorry for the poor girl. This is a<line>
 scary situation...<line>
-<redname><diamond>Funazou<line>
-Then we must hurry to where the Buyoyons<line>
-grow!!<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
+Then we must hurry to where the<line>
+Doughboys grow!!<line>
+<redname><diamond>Cletus Carp<line>
 What's that? 'Stuff'? If you're gonna grab<line>
 it, grab it quick! We must hurry!<line>
 <:end><line>
 <wait>:<1><line>
 <:func> <2><2> <-><1><line>
-<rname><diamond>Funazou<line>
+<rname><diamond>Cletus Carp<line>
 What is it, Detective? Weren't you gonna<line>
 grab that 'Stuff' of yours?<line>
-<redname><diamond>Funazou<line>
+<redname><diamond>Cletus Carp<line>
 Please, do what you must! After that, we<line>
 must go save Ressie's daughter!<line>
 <:end><line>

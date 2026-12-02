@@ -1,6 +1,6 @@
 # Starfy 2 English patch (Densetsu no Stafy 2, GBA) - source
 
-Source for "Starfy 2 Eng v0.9.9": the English fan translation of Densetsu no Stafy 2, built on Megahog2014's
+Source for "Starfy 2 Eng v1.0.2": the English fan translation of Densetsu no Stafy 2, built on Megahog2014's
 Starfy 2 translation project (GPL-3.0) with art from Luckylodeon98's fork. Licence: GPL-3.0 (see LICENSE).
 
 ## Base ROM
@@ -8,8 +8,8 @@ Place your base ROM at `base/stafy2_jp.gba` (any path works; pass it to build.sh
 - Densetsu no Stafy 2 (Japan), clean, 16 MiB (16,777,216 bytes)
 - CRC32 `EA73EB54`, SHA1 `8322867cc4369307048deb20a8bb16c3dd0910df`, MD5 `0635251b85657f9c1de295546da09aeb`
 
-Release build (16 MiB, `./build.sh --rom16`): CRC32 `EC61D726`, SHA1 `bd3fbaf52e37bef3b58d3ba03437b337e69f4bf8`
-(patch SHA1 `b3655af73d7e363c974c06d0346a8884c704bfd1`). The blocks that earlier versions put above 16 MiB are moved into
+Release build (16 MiB, `./build.sh --rom16 --pad-tail`, then the post-steps in `tools/post_steps/`): CRC32 `24CAAA74`, SHA1 `de9b263c47d6e20f4325fc0d044f2c6499d112cb`
+(patch SHA1 `89122652fd1f23129692f136bb5899bfba2a8d20`, patch SHA-256 `102dc5c024ff493614a0074aa9ccdb44505542008811649f4c5d2b58ca0d156f`). The blocks that earlier versions put above 16 MiB are moved into
 the original image's free space (`tools/rom16.py`; `tools/rom16_audit.py` compares the two layouts).
 Old 32 MiB layout (`./build.sh` without `--rom16`, same content, not released): CRC32 `EE1ED052`,
 SHA1 `f7b60e1a3de57f259a5b2f5a3c3e40b2686b7541`.
@@ -21,7 +21,7 @@ No ROMs are included.
   armips sources (`asm/*.asm`) and `assemble.bat`. Never edited by the build; ROMs, .exe files and scratch archives removed.
 - `backfill/scripts/` - additional/updated translated scripts (mirrors `upstream/asm/bin/text/`).
 - `overlay/` - fixes layered over the upstream tree (see `overlay/README.md`): graphics, glyph overrides, armips patches.
-- `tools/` - build helpers (`batsteps.py` parses assemble.bat, `overlay.py`, `glyphs.py`, `gfx_prep.py`, `rom16.py`, `check_script_sizes.py`, `gfx/*.py`; optional `env.sh`).
+- `tools/` - build helpers (`batsteps.py` parses assemble.bat, `overlay.py`, `glyphs.py`, `gfx_prep.py`, `rom16.py`, `pad_tail.py`, `check_script_sizes.py`, `post_steps/`, `gfx/*.py`; optional `env.sh`).
 - `build.sh` - full build: base ROM -> patched ROM -> .bps.
 
 ## Tools
@@ -45,7 +45,7 @@ cp /path/to/Atlas.exe /path/to/lzss.exe tools/bin/
 The build works in `build/` (scratch copy) and prints the patched ROM CRC32; `build/stafy2_en.gba` is the patched ROM and
 `out/stafy2_en.bps` the patch. Any Atlas error fails the build by default (`STRICT_ATLAS=0` warns and continues like
 assemble.bat); `--no-logo` keeps the Japanese title logo; `--rom16` makes the 16 MiB release layout
-(`./build.sh --rom16 base/stafy2_jp.gba out/stafy2_en_16.bps`). New scenes are built in parallel (`OVERLAY_JOBS=N`, default: all cores).
+(`./build.sh --rom16 --pad-tail base/stafy2_jp.gba out/stafy2_en_16.bps`). `--pad-tail` moves the VWF routine earlier so a large 0xFF tail is left for flash-cart payloads. After the build, run each script in `tools/post_steps/` on the patched ROM in name order (Photo 011 bowls, then the 2-color quick-save FILE and YES/NO tiles) to match the release CRC. New scenes are built in parallel (`OVERLAY_JOBS=N`, default: all cores).
 The first wine run creates a wine prefix in `tools/wineprefix` (set `WINEPREFIX` to use another). If wine is not on your
 PATH, set `WINE_BIN` to its `bin/` folder (read by `tools/env.sh`).
 

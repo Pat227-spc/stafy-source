@@ -21,7 +21,7 @@
 <:flagon> <9><3><0><2><line>
 <:se><line>
 <rname><diamond>Moe<line>
-Oh, there're some <textcolor_d>Ginjis<textcolor_0> over there!<line>
+Oh, there're some <textcolor_d>Anemontys<textcolor_0> over there!<line>
 <redname><diamond>Moe<line>
 Wait, you dunno what they are? I shoulda<line>
 guessed, huh?<line>

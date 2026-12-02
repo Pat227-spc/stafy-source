@@ -3,15 +3,18 @@
 #      BUILD=dir scratch dir (default ./build), REPO=dir (default ./upstream)
 #      OVERLAY_JOBS=N parallel Atlas+lzss for overlay scenes (default: nproc)
 # Linux equivalent of upstream/assemble.bat (Densetsu no Stafy 2 EN fan translation).
-# usage: ./build.sh [--dummy-ok] [--no-overlay] [--no-gfx] [--no-logo] [--rom16] BASE_ROM.gba [OUT_BPS]
+# usage: ./build.sh [--dummy-ok] [--no-overlay] [--no-gfx] [--no-logo] [--rom16] [--pad-tail] BASE_ROM.gba [OUT_BPS]
 #   --rom16 builds the optional 16 MiB variant (same content, nothing above 0x08FFFFFF, 0xFF padding; see tools/rom16.py)
+#   --pad-tail moves the VWF routine and width tables from 0x08FF6F38 back 0xC0000, leaving a large
+#     trailing 0xFF tail so the official SuperCard client's restart / real-time-save payload fits below 16 MiB
+#     (see tools/pad_tail.py). Works with or without --rom16.
 #   --no-logo keeps the Japanese title logo (skips overlay/patches/60_title_logo.asm)
 #   Graphics: upstream asm/graphics.asm (normally a separate outputGFX.gba build) is merged, block moved to 0x09200000.
 #   Overlays: backfill/scripts/ (mirrors asm/bin/text/) then overlay/ (mirrors the repo root) are copied over the
 #   scratch tree when they exist. New scene .txt files get import.bin reset + Atlas + lzss and are linked via
 #   //POINTER: headers or scenes.tsv (see tools/overlay.py). Upstream files are never edited.
 #   BASE_ROM must be the clean Japanese ROM (16 MiB, CRC32 EA73EB54). It is only read.
-#   Builds in ./build/ (a scratch copy of the repo tree); upstream/ is never modified.
+#   Builds in ./build/ (a scratch copy of the repo tree); the repo is never modified.
 #   Emits out/stafy2_en.bps (default) via native flips.
 #   --dummy-ok: allow a non-matching base ROM (tool smoke tests); VWF.bps is then applied
 #               with --ignore-checksum and the result is NOT a valid patch.
@@ -20,32 +23,28 @@ HERE="$(cd "$(dirname "$0")" && pwd)"
 REPO="${REPO:-$HERE/upstream}"
 TOOLS="$HERE/tools"
 BUILD="${BUILD:-$HERE/build}"
-# optional tools/env.sh: WINE_BIN (wine not on PATH), WINEPREFIX, wine warm-up
+# wine PATH + WINEPREFIX + warm-up
 # shellcheck source=/dev/null
 [[ -f "$TOOLS/env.sh" ]] && source "$TOOLS/env.sh"
 STRICT_ATLAS="${STRICT_ATLAS:-1}"
 OVERLAY_JOBS="${OVERLAY_JOBS:-$(nproc 2>/dev/null || echo 8)}"
 EXPECT_CRC=EA73EB54
-DUMMY=0; OVERLAY=1; LOGO=1; ROM16=0; GFX=${GFX:-1}   # graphics merge on by default (--no-gfx to disable)
+DUMMY=0; OVERLAY=1; LOGO=1; ROM16=0; PAD_TAIL=0; GFX=${GFX:-1}   # graphics merge on by default (--no-gfx to disable)
 GFX_BASE=0x09200000   # upstream graphics.asm uses 0x09000000, which collides with the uncompressed text
 while [[ "${1:-}" == --* ]]; do case "$1" in
-  --dummy-ok) DUMMY=1;; --no-overlay) OVERLAY=0;; --gfx) GFX=1;; --no-gfx) GFX=0;; --no-logo) LOGO=0;; --rom16) ROM16=1;; *) echo "unknown option $1" >&2; exit 1;; esac; shift; done
+  --dummy-ok) DUMMY=1;; --no-overlay) OVERLAY=0;; --gfx) GFX=1;; --no-gfx) GFX=0;; --no-logo) LOGO=0;; --rom16) ROM16=1;; --pad-tail) PAD_TAIL=1;; *) echo "unknown option $1" >&2; exit 1;; esac; shift; done
 # Overlays (on by default when the dir exists; later wins): "SRC:DEST-PREFIX-IN-TREE"
 OVERLAY_SPECS=("$HERE/backfill/scripts:asm/bin/text" "$HERE/overlay:." ${OVERLAY_EXTRA:-})   # OVERLAY_EXTRA="dir:prefix ..." for experiments
 OVL_BASE=0x09400000; OVL_END=0x09E40000   # free expansion space (uncompressed text ends ~0x09019000, VWF minifont at 0x09E5D98C)
 GFX_AREA=0x00200000; FREE=0; PATCH_LO=0x1F00000; PATCH_HI=0x2000000   # free space byte: 0x00 (appended padding)
 if [[ $ROM16 == 1 ]]; then   # 16 MiB variant: the same blocks in the original image's 0xFF free space (layout table: tools/rom16.py)
   GFX_BASE=0x08C80000; GFX_AREA=0x00080000; OVL_BASE=0x08D00000; OVL_END=0x08E40000; FREE=255; PATCH_LO=0xF00000; PATCH_HI=0xF80000; fi
+# pad-tail places VWF at 0x08F36F38; shrink the 16 MiB patch-area check so that region is not required to be empty
+if [[ $PAD_TAIL == 1 && $ROM16 == 1 ]]; then PATCH_HI=0xF36000; fi
 BASE="${1:?usage: build.sh [--dummy-ok] BASE_ROM [OUT_BPS]}"
 OUT="${2:-$HERE/out/stafy2_en.bps}"
-# Windows (Git Bash / MSYS2): run the .exe tools natively; elsewhere run Atlas.exe/lzss.exe under wine.
-case "$(uname -s)" in MINGW*|MSYS*|CYGWIN*) WINE=(); EXE=.exe;; *) WINE=(wine); EXE=;; esac
-export STAFY_WINE="${WINE[*]-}"   # plain string for the parallel overlay workers (arrays are not exported)
-ARMIPS="$TOOLS/bin/armips$EXE"; FLIPS="$TOOLS/bin/flips$EXE"
-# Third-party tools are not bundled; see tools/README.md. Atlas.exe and lzss.exe run under wine.
-for x in "$ARMIPS" "$FLIPS" "$TOOLS/bin/Atlas.exe" "$TOOLS/bin/lzss.exe"; do
-  [[ -f "$x" ]] || { echo "missing tool: $x (see tools/README.md)" >&2; exit 1; }; done
-export WINEPREFIX="${WINEPREFIX:-$TOOLS/wineprefix}" WINEDEBUG="${WINEDEBUG:--all}" WINEDLLOVERRIDES="${WINEDLLOVERRIDES:-mscoree,mshtml=;winedbg.exe=d}"
+ARMIPS="$TOOLS/bin/armips"; FLIPS="$TOOLS/bin/flips"
+export WINEPREFIX="${WINEPREFIX:-$HOME/.wine-stafy}" WINEDEBUG="${WINEDEBUG:--all}" WINEDLLOVERRIDES="${WINEDLLOVERRIDES:-mscoree,mshtml=;winedbg.exe=d}"
 LOG="$BUILD/build.log"
 step(){ echo "== $*" | tee -a "$LOG"; }
 die(){ echo "BUILD FAILED: $*" | tee -a "$LOG" >&2; exit 1; }
@@ -67,7 +66,6 @@ step "copy repo tree to scratch (no .git, no ROMs/tmp/padding)"
 T="$BUILD/tree"; mkdir -p "$T"
 tar -C "$REPO" --exclude=.git --exclude='*.gba' --exclude='*.tmp' --exclude='rom/padding.bin' \
     --exclude='*.sav' --exclude='*.ss[0-9]' --exclude='*.sa[0-9]' -cf - . | tar -C "$T" -xf -
-cp "$TOOLS/bin/Atlas.exe" "$TOOLS/bin/lzss.exe" "$T/"
 if [[ $OVERLAY == 1 ]]; then
   step "overlays"
   specs=(); for sp in "${OVERLAY_SPECS[@]}"; do [[ -d "${sp%:*}" ]] && specs+=("$sp") && echo "  using ${sp%:*}" | tee -a "$LOG"; done
@@ -91,7 +89,7 @@ for root,_,files in os.walk('.'):
             if c!=d: open(p,'wb').write(c); n+=1
 print(f"{n} files converted")
 PY
-[[ ${#WINE[@]} == 0 ]] || wineserver -p 120 2>/dev/null || true   # keep one wineserver alive: ~10x faster per-call startup
+wineserver -p 120 2>/dev/null || true   # keep one wineserver alive: ~10x faster per-call startup
 
 step "flips --apply asm/VWF/VWF.bps rom/output.gba (native flips)"
 IGN=(); [[ $DUMMY == 1 && "$BCRC" != "$EXPECT_CRC" ]] && IGN=(--ignore-checksum)
@@ -104,6 +102,10 @@ if [[ $ROM16 == 1 ]]; then step "rom16: 16 MiB variant, no padding appended"; py
 else
 step "append 16 MiB padding (upstream padding.bin is all 0x00) -> 32 MiB"
 truncate -s 33554432 rom/output.gba
+fi
+if [[ $PAD_TAIL == 1 ]]; then
+  step "pad-tail: move VWF routine and width tables earlier (0x08F36F38)"
+  python3 "$TOOLS/pad_tail.py" prep "$T" 2>&1 | tee -a "$LOG"; [[ ${PIPESTATUS[0]} == 0 ]] || die "pad_tail prep failed"
 fi
 
 step "parse assemble.bat"
@@ -127,10 +129,10 @@ PY
 python3 "$TOOLS/batsteps.py" "$T" "$REPO/assemble.bat" > "$BUILD/steps.tsv" 2>>"$LOG"
 grep -E 'MISSING|NOFILES|UNHANDLED' "$LOG" && echo "WARNING: see above (assemble.bat refs not found)" || true
 
-step "Atlas (Atlas.exe) - $(grep -c ^atlas "$BUILD/steps.tsv") scripts"
+step "Atlas (wine Atlas.exe) - $(grep -c ^atlas "$BUILD/steps.tsv") scripts"
 fail=0
 while IFS=$'\t' read -r op a b; do [[ $op == atlas ]] || continue
-  out=$(timeout 120 "${WINE[@]}" ./Atlas.exe </dev/null "$(echo "$a" | tr / '\\')" "$(echo "$b" | tr / '\\')" 2>&1 | tr -d '\r') || true
+  out=$(timeout 120 wine Atlas.exe </dev/null "$(echo "$a" | tr / '\\')" "$(echo "$b" | tr / '\\')" 2>&1 | tr -d '\r') || true
   echo "--- Atlas $a $b"$'\n'"$out" >> "$BUILD/atlas.log"
   if ! grep -q "Insertion - 0 error(s)" <<<"$out" || ! grep -q "Parsing - 0 error(s)" <<<"$out"; then
     echo "ATLAS PROBLEM: $a <- $b"; { echo "$out" | grep -a -m5 '^Error\|^Warning\|exception\| [1-9][0-9]* error' || true; }; fi
@@ -142,11 +144,11 @@ echo "Atlas problems: $fail (full output in build/atlas.log)" | tee -a "$LOG"
 [[ $fail == 0 ]] || [[ "$STRICT_ATLAS" != 1 ]] || die "Atlas errors (STRICT_ATLAS=1; $fail problem(s); see build/atlas.log)"
 if [[ $ROM16 == 1 ]]; then python3 "$TOOLS/rom16.py" snap rom/output.gba "$BUILD/rom16_text.bin" 2>&1 | tee -a "$LOG"; [[ ${PIPESTATUS[0]} == 0 ]] || die "rom16 text check failed"; fi
 
-step "lzss -ewo (lzss.exe, CUE 2011)"
+step "lzss -ewo (wine lzss.exe, CUE 2011)"
 while IFS=$'\t' read -r op rest; do [[ $op == lzss ]] || continue
   IFS=$'\t' read -r -a files <<<"$rest"
   wpaths=(); for f in "${files[@]}"; do wpaths+=("$(echo "$f" | tr / '\\')"); done
-  timeout 300 "${WINE[@]}" ./lzss.exe -ewo "${wpaths[@]}" </dev/null 2>&1 | tr -d '\r' >> "$BUILD/lzss.log" || die "lzss failed on $rest"
+  timeout 300 wine lzss.exe -ewo "${wpaths[@]}" </dev/null 2>&1 | tr -d '\r' >> "$BUILD/lzss.log" || die "lzss failed on $rest"
 done < "$BUILD/steps.tsv"
 echo "lzss done: $(grep -c ^lzss "$BUILD/steps.tsv") invocations (build/lzss.log)" | tee -a "$LOG"
 
@@ -165,7 +167,7 @@ ovl_one() {
   local bin="${rel%.*}.ovl.bin" st="$BUILD/ovl_status/$nsc.status"
   cp asm/bin/text/import.bin "$bin" || { echo FAIL > "$st"; echo "OVERLAY ATLAS FAIL: $src (import.bin)"; return 0; }
   local out
-  out=$(timeout 120 $STAFY_WINE ./Atlas.exe </dev/null "$(echo "$bin" | tr / '\\')" "$(echo "$rel" | tr / '\\')" 2>&1 | tr -d '\r') || true
+  out=$(timeout 120 wine Atlas.exe </dev/null "$(echo "$bin" | tr / '\\')" "$(echo "$rel" | tr / '\\')" 2>&1 | tr -d '\r') || true
   { echo "--- Atlas(overlay) $bin $rel"; echo "$out"; } >> "$BUILD/atlas.log.$nsc"
   if ! grep -q "Insertion - 0 error(s)" <<<"$out" || ! grep -q "Parsing - 0 error(s)" <<<"$out"; then
     echo FAIL > "$st"
@@ -173,7 +175,7 @@ ovl_one() {
     echo "$out" | grep -a -m5 '^Error\|^Warning\|exception' || true
     return 0
   fi
-  if ! timeout 120 $STAFY_WINE ./lzss.exe -ewo "$(echo "$bin" | tr / '\\')" </dev/null 2>&1 | tr -d '\r' >> "$BUILD/lzss.log.$nsc"; then
+  if ! timeout 120 wine lzss.exe -ewo "$(echo "$bin" | tr / '\\')" </dev/null 2>&1 | tr -d '\r' >> "$BUILD/lzss.log.$nsc"; then
     echo FAIL > "$st"; echo "OVERLAY LZSS FAIL: $src"; return 0
   fi
   if [[ -z "$ptrs" ]]; then echo NOPTR > "$st"; echo "OVERLAY NO POINTER (built, not linked): $src"; return 0; fi
@@ -277,6 +279,7 @@ if [[ $OVERLAY == 1 ]] && compgen -G "$HERE/overlay/patches/*.asm" > /dev/null; 
   python3 -c "import sys;d=open('rom/output.gba','rb').read();sys.exit(0 if d[$PATCH_LO:$PATCH_HI].count($FREE)==$PATCH_HI-$PATCH_LO else 'patch area not free')" || die "patch area not free"
   for pf in "$HERE"/overlay/patches/*.asm; do
     if [[ $LOGO == 0 && "$(basename "$pf")" == 60_title_logo.asm ]]; then echo "skip patches/60_title_logo.asm (--no-logo)" | tee -a "$LOG"; continue; fi
+    if [[ $PAD_TAIL == 0 && "$(basename "$pf")" == 00_vwf_code.asm ]]; then echo "skip patches/00_vwf_code.asm (pass --pad-tail to enable)" | tee -a "$LOG"; continue; fi
     echo "armips patches/$(basename "$pf")" | tee -a "$LOG"
     "$ARMIPS" -root "$T" "patches/$(basename "$pf")" 2>&1 | tee -a "$LOG"; [[ ${PIPESTATUS[0]} == 0 ]] || die "armips $(basename "$pf") failed"
   done
@@ -285,6 +288,7 @@ fi
 step "script size check (tools/check_script_sizes.py: every in-level script must fit the chat buffer, 0x100 margin)"
 python3 "$TOOLS/check_script_sizes.py" rom/output.gba --margin 0x100 2>&1 | tee -a "$LOG"; [[ ${PIPESTATUS[0]} == 0 ]] || die "script size check failed"
 if [[ $ROM16 == 1 ]]; then step "rom16 final check"; python3 "$TOOLS/rom16.py" final "$BASE" rom/output.gba "$BUILD/rom16_text.bin" 2>&1 | tee -a "$LOG"; [[ ${PIPESTATUS[0]} == 0 ]] || die "rom16 final check failed"; fi
+if [[ $PAD_TAIL == 1 ]]; then step "pad-tail final check"; python3 "$TOOLS/pad_tail.py" final rom/output.gba 2>&1 | tee -a "$LOG"; [[ ${PIPESTATUS[0]} == 0 ]] || die "pad_tail final check failed"; fi
 fail=${fail:-0}; ovl_fail=${ovl_fail:-0}
 step "create BPS"
 cp rom/output.gba "$BUILD/stafy2_en.gba"

@@ -15,21 +15,21 @@
 #JMP(000000)
 
 <:func> <2><2> <-><1><line>
-<rname><diamond>Gaganmo<line>
-Sooo goood~! Ganmodoki really is the best!<line>
-<redname><diamond>Gaganmo<line>
+<rname><diamond>Chilisquirrel<line>
+Sooo goood~! Chili really is the best!<line>
+<redname><diamond>Chilisquirrel<line>
 Oh, Starfy! Long time no see!<line>
-<redname><diamond>Gaganmo<line>
+<redname><diamond>Chilisquirrel<line>
 Hey, lemme teach you something great!<line>
-<redname><diamond>Gaganmo<line>
+<redname><diamond>Chilisquirrel<line>
 When you beat a mini-game on Normal mode...<line>
-<redname><diamond>Gaganmo<line>
+<redname><diamond>Chilisquirrel<line>
 Have you beaten "Hard" already?<line>
-<redname><diamond>Gaganmo<line>
+<redname><diamond>Chilisquirrel<line>
 Well... They say that if you beat Hard<line>
 mode, you'll get something nice as a<line>
 reward!<line>
-<redname><diamond>Gaganmo<line>
+<redname><diamond>Chilisquirrel<line>
 Huh? You already knew that? Oh ok... It<line>
 wasn't important anyways...<line>
 <:end><line>

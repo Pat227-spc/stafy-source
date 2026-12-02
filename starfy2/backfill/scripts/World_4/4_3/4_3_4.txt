@@ -15,10 +15,10 @@
 #JMP(000000)
 
 <:func> <2><2> <-><1><line>
-<rname><diamond>Savako<line>
+<rname><diamond>Mackayla<line>
 Like, this job pays sooo little~. Maybe I'll<line>
 just quit~.<line>
-<redname><diamond>Savako<line>
+<redname><diamond>Mackayla<line>
 I was hopin' to meet someone nice~? But all<line>
 I got was a guy with a girlfriend and some<line>
 weird clam~...<line>

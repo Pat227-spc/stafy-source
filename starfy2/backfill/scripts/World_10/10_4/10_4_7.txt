@@ -24,7 +24,7 @@
 <:obj> <1> <4><line>
 We've got you now, you creep!<line>
 <:c><line>
-<redname><diamond>Echigyoya<line>
+<redname><diamond>Swindlefin<line>
 <:obj> <2> <4><line>
 Eeeek... P-please, have mercy... I-I beg of<line>
 you.<line>
@@ -38,10 +38,10 @@ after all you've done!?<line>
 Hm? So this is the switch, huh? Phew, we<line>
 made it in time.<line>
 <redname><diamond>Moe<line>
-Echigyoya! Tell me, what's your secret<line>
+Swindlefin! Tell me, what's your secret<line>
 plan!? Can't be any good, right!?<line>
 <:c><line>
-<redname><diamond>Echigyoya<line>
+<redname><diamond>Swindlefin<line>
 <:obj> <2> <4><line>
 W-Were I to relay such information, Lord<line>
 Tenth would-<line>
@@ -53,7 +53,7 @@ Hey, Starf'. Sounds like this guy wants a<line>
 taste of your Star Spin.<line>
 <:c><line>
 <wait><:obj> <1> <9> <2> <0><line>
-<rname><diamond>Echigyoya<line>
+<rname><diamond>Swindlefin<line>
 <:obj> <2> <4><line>
 I-I understand! I'll talk, I'll talk!...Y-You<line>
 see...<line>
@@ -76,7 +76,7 @@ Hyup!<line>
 <rname><diamond>Moe<line>
 ...Huh?<line>
 <:c><line>
-<redname><diamond>Echigyoya<line>
+<redname><diamond>Swindlefin<line>
 <:obj> <2> <4><line>
 Ah...<line>
 <:c><line>
@@ -87,9 +87,9 @@ Ah...<line>
 <rname><diamond>Moe<line>
 <:obj> <1> <4><line>
 WAAAAAAUGH!!! WHAT THE HECK'D YOU DO,<line>
-ECHIGYOYA!?<line>
+SWINDLEFIN!?<line>
 <:c><line>
-<redname><diamond>Echigyoya<line>
+<redname><diamond>Swindlefin<line>
 <:obj> <2> <4><line>
 B-But it wasn't my fault-<line>
 <:c><line>

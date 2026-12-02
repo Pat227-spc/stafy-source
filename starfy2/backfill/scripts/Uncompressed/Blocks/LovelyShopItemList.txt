@@ -79,7 +79,7 @@ Bad Turtle Kids　<end>
 //POINTER #10 @ $2D3CC4 - STRING #10 @ $2D36E8
 
 #WRITE(GBA,$2D3CC4)
-Gaganmo　　    <end>
+Chilisquirrel　　    <end>
 
 
 //POINTER #11 @ $2D3CD0 - STRING #11 @ $2D36FC
@@ -140,7 +140,7 @@ Tweeto　　    <end>
 //POINTER #20 @ $2D3D3C - STRING #20 @ $2D37B0
 
 #WRITE(GBA,$2D3D3C)
-Savako　    <end>
+Mackayla　    <end>
 
 
 //POINTER #21 @ $2D3D48 - STRING #21 @ $2D37C4
@@ -164,7 +164,7 @@ Ookids　    <end>
 //POINTER #24 @ $2D3D6C - STRING #24 @ $2D3800
 
 #WRITE(GBA,$2D3D6C)
-Orisu and Korisu<end>
+Nutty and Hazel<end>
 
 
 //POINTER #25 @ $2D3D78 - STRING #25 @ $2D3814
@@ -176,7 +176,7 @@ Shurikit　   <end>
 //POINTER #26 @ $2D3D84 - STRING #26 @ $2D3828
 
 #WRITE(GBA,$2D3D84)
-Kamone　    <end>
+Busy Platy　    <end>
 
 
 //POINTER #27 @ $2D3D90 - STRING #27 @ $2D383C
@@ -309,7 +309,7 @@ Taiblond　<end>
 //POINTER #48 @ $2D3E8C - STRING #48 @ $2D39E0
 
 #WRITE(GBA,$2D3E8C)
-Horun　<end>
+Blowhorn　<end>
 
 
 //POINTER #49 @ $2D3E98 - STRING #49 @ $2D39F4
@@ -400,7 +400,7 @@ Ressie　<end>
 //POINTER #63 @ $2D3F40 - STRING #63 @ $2D3B0C
 
 #WRITE(GBA,$2D3F40)
-Funazou　<end>
+Cletus Carp　<end>
 
 
 //POINTER #64 @ $2D3F4C - STRING #64 @ $2D3B20
@@ -424,7 +424,7 @@ Fluffy　<end>
 //POINTER #67 @ $2D3F70 - STRING #67 @ $2D3B5C
 
 #WRITE(GBA,$2D3F70)
-The Kunoichi　<end>
+The Ninjas　<end>
 
 
 //POINTER #68 @ $2D3F7C - STRING #68 @ $2D3B70

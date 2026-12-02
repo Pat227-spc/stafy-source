@@ -56,7 +56,7 @@ Fishfly<end>
 //POINTER #8 @ $2CB278 - STRING #8 @ $2CA6D0
 
 #WRITE(GBA,$2CB278)
-Wavoid<end>
+Void<end>
 
 
 //POINTER #9 @ $2CB284 - STRING #9 @ $2CA6DC
@@ -152,7 +152,7 @@ Snark<end>
 //POINTER #24 @ $2CB338 - STRING #24 @ $2CA79C
 
 #WRITE(GBA,$2CB338)
-Weenah<end>
+Wiener<end>
 
 
 //POINTER #25 @ $2CB344 - STRING #25 @ $2CA7A8
@@ -194,7 +194,7 @@ The Peking Duck<end>
 //POINTER #31 @ $2CB38C - STRING #31 @ $2CA808
 
 #WRITE(GBA,$2CB38C)
-Pointspecter<end>
+Key Reaper<end>
 
 
 //POINTER #32 @ $2CB398 - STRING #32 @ $2CA818
@@ -242,7 +242,7 @@ Squidapult<end>
 //POINTER #39 @ $2CB3EC - STRING #39 @ $2CA86C
 
 #WRITE(GBA,$2CB3EC)
-Ohno<end>
+Spiker<end>
 
 
 //POINTER #40 @ $2CB3F8 - STRING #40 @ $2CA87C
@@ -272,7 +272,7 @@ Sisturt<end>
 //POINTER #44 @ $2CB428 - STRING #44 @ $2CA8C0
 
 #WRITE(GBA,$2CB428)
-Gaganmo<end>
+Chilisquirrel<end>
 
 
 //POINTER #45 @ $2CB434 - STRING #45 @ $2CA8CC
@@ -284,7 +284,7 @@ Puchi Ogura #3<end>
 //POINTER #46 @ $2CB440 - STRING #46 @ $2CA8E0
 
 #WRITE(GBA,$2CB440)
-Kiremoth<end>
+Tantrumoth<end>
 
 
 //POINTER #47 @ $2CB44C - STRING #47 @ $2CA8EC
@@ -320,13 +320,13 @@ Skullshark<end>
 //POINTER #52 @ $2CB488 - STRING #52 @ $2CA928
 
 #WRITE(GBA,$2CB488)
-Halbird<end>
+Woodpiercer<end>
 
 
 //POINTER #53 @ $2CB494 - STRING #53 @ $2CA934
 
 #WRITE(GBA,$2CB494)
-Gyrashell<end>
+Chorus<end>
 
 
 //POINTER #54 @ $2CB4A0 - STRING #54 @ $2CA940
@@ -344,25 +344,25 @@ Jetsetfish<end>
 //POINTER #56 @ $2CB4B8 - STRING #56 @ $2CA958
 
 #WRITE(GBA,$2CB4B8)
-Upon<end>
+Boingo<end>
 
 
 //POINTER #57 @ $2CB4C4 - STRING #57 @ $2CA964
 
 #WRITE(GBA,$2CB4C4)
-Togerinu<end>
+Spikerina<end>
 
 
 //POINTER #58 @ $2CB4D0 - STRING #58 @ $2CA970
 
 #WRITE(GBA,$2CB4D0)
-Togerino<end>
+Spikerino<end>
 
 
 //POINTER #59 @ $2CB4DC - STRING #59 @ $2CA97C
 
 #WRITE(GBA,$2CB4DC)
-The Jellato Sisters<end>
+Jellato Sisters<end>
 
 
 //POINTER #60 @ $2CB4E8 - STRING #60 @ $2CA98C
@@ -374,7 +374,7 @@ Tweeto<end>
 //POINTER #61 @ $2CB4F4 - STRING #61 @ $2CA998
 
 #WRITE(GBA,$2CB4F4)
-Savako<end>
+Mackayla<end>
 
 
 //POINTER #62 @ $2CB500 - STRING #62 @ $2CA9A4
@@ -416,7 +416,7 @@ Puchi Ogura #4<end>
 //POINTER #68 @ $2CB548 - STRING #68 @ $2CA9E4
 
 #WRITE(GBA,$2CB548)
-Mandogora<end>
+Mandragora<end>
 
 
 //POINTER #69 @ $2CB554 - STRING #69 @ $2CA9F4
@@ -476,13 +476,13 @@ Serprise<end>
 //POINTER #78 @ $2CB5C0 - STRING #78 @ $2CAA68
 
 #WRITE(GBA,$2CB5C0)
-Orisu<end>
+Nutty<end>
 
 
 //POINTER #79 @ $2CB5CC - STRING #79 @ $2CAA70
 
 #WRITE(GBA,$2CB5CC)
-Korisu<end>
+Hazel<end>
 
 
 //POINTER #80 @ $2CB5D8 - STRING #80 @ $2CAA78
@@ -494,7 +494,7 @@ Shurikit<end>
 //POINTER #81 @ $2CB5E4 - STRING #81 @ $2CAA84
 
 #WRITE(GBA,$2CB5E4)
-Kamone<end>
+Busy Platy<end>
 
 
 //POINTER #82 @ $2CB5F0 - STRING #82 @ $2CAA90
@@ -530,7 +530,7 @@ Puchi Ogura #5<end>
 //POINTER #87 @ $2CB62C - STRING #87 @ $2CAACC
 
 #WRITE(GBA,$2CB62C)
-Numan<end>
+Marsha<end>
 
 
 //POINTER #88 @ $2CB638 - STRING #88 @ $2CAAD8
@@ -554,7 +554,7 @@ Wakazashi<end>
 //POINTER #91 @ $2CB65C - STRING #91 @ $2CAAF8
 
 #WRITE(GBA,$2CB65C)
-Glassysquish<end>
+Steerclear<end>
 
 
 //POINTER #92 @ $2CB668 - STRING #92 @ $2CAB04
@@ -674,7 +674,7 @@ Unihorn<end>
 //POINTER #111 @ $2CB74C - STRING #111 @ $2CABE8
 
 #WRITE(GBA,$2CB74C)
-Gheischt<end>
+Stone Face<end>
 
 
 //POINTER #112 @ $2CB758 - STRING #112 @ $2CABF4
@@ -692,7 +692,7 @@ Russell<end>
 //POINTER #114 @ $2CB770 - STRING #114 @ $2CAC08
 
 #WRITE(GBA,$2CB770)
-Pitapita<end>
+Punter<end>
 
 
 //POINTER #115 @ $2CB77C - STRING #115 @ $2CAC14
@@ -722,7 +722,7 @@ Dumbark<end>
 //POINTER #119 @ $2CB7AC - STRING #119 @ $2CAC3C
 
 #WRITE(GBA,$2CB7AC)
-Isogin<end>
+Runner<end>
 
 
 //POINTER #120 @ $2CB7B8 - STRING #120 @ $2CAC48
@@ -788,7 +788,7 @@ Tutweets<end>
 //POINTER #130 @ $2CB830 - STRING #130 @ $2CACC4
 
 #WRITE(GBA,$2CB830)
-Horun<end>
+Blowhorn<end>
 
 
 //POINTER #131 @ $2CB83C - STRING #131 @ $2CACD0
@@ -830,7 +830,7 @@ Butterfly<end>
 //POINTER #137 @ $2CB884 - STRING #137 @ $2CAD28
 
 #WRITE(GBA,$2CB884)
-Ubermunch<end>
+Capegator<end>
 
 
 //POINTER #138 @ $2CB890 - STRING #138 @ $2CAD34
@@ -932,13 +932,13 @@ Puchi Ogura #8<end>
 //POINTER #154 @ $2CB950 - STRING #154 @ $2CAE30
 
 #WRITE(GBA,$2CB950)
-Yurikarugo<end>
+Escargoo<end>
 
 
 //POINTER #155 @ $2CB95C - STRING #155 @ $2CAE3C
 
 #WRITE(GBA,$2CB95C)
-Columbidet<end>
+Potty Pigeon<end>
 
 
 //POINTER #156 @ $2CB968 - STRING #156 @ $2CAE48
@@ -968,19 +968,19 @@ Chumbrella<end>
 //POINTER #160 @ $2CB998 - STRING #160 @ $2CAE78
 
 #WRITE(GBA,$2CB998)
-Fossevil<end>
+Fossil Foot<end>
 
 
 //POINTER #161 @ $2CB9A4 - STRING #161 @ $2CAE88
 
 #WRITE(GBA,$2CB9A4)
-Almonto<end>
+Ammonaut<end>
 
 
 //POINTER #162 @ $2CB9B0 - STRING #162 @ $2CAE94
 
 #WRITE(GBA,$2CB9B0)
-Whoa-Crow<end>
+Whoa Crow<end>
 
 
 //POINTER #163 @ $2CB9BC - STRING #163 @ $2CAEA0
@@ -1004,19 +1004,19 @@ Moohawk<end>
 //POINTER #166 @ $2CB9E0 - STRING #166 @ $2CAEC0
 
 #WRITE(GBA,$2CB9E0)
-Ginji<end>
+Anemonty<end>
 
 
 //POINTER #167 @ $2CB9EC - STRING #167 @ $2CAEC8
 
 #WRITE(GBA,$2CB9EC)
-Buyoyon<end>
+Doughboy<end>
 
 
 //POINTER #168 @ $2CB9F8 - STRING #168 @ $2CAED4
 
 #WRITE(GBA,$2CB9F8)
-Funazou<end>
+Cletus Carp<end>
 
 
 //POINTER #169 @ $2CBA04 - STRING #169 @ $2CAEE0
@@ -1058,7 +1058,7 @@ Puchi Ogura #9<end>
 //POINTER #175 @ $2CBA4C - STRING #175 @ $2CAF34
 
 #WRITE(GBA,$2CBA4C)
-Jiiyan<end>
+Jeeves<end>
 
 
 //POINTER #176 @ $2CBA58 - STRING #176 @ $2CAF40
@@ -1070,19 +1070,19 @@ Ouroborobo<end>
 //POINTER #177 @ $2CBA64 - STRING #177 @ $2CAF4C
 
 #WRITE(GBA,$2CBA64)
-Shakke<end>
+Sockeye<end>
 
 
 //POINTER #178 @ $2CBA70 - STRING #178 @ $2CAF58
 
 #WRITE(GBA,$2CBA70)
-Dokazun<end>
+Grouchspike<end>
 
 
 //POINTER #179 @ $2CBA7C - STRING #179 @ $2CAF64
 
 #WRITE(GBA,$2CBA7C)
-Rannan<end>
+Foxtrot<end>
 
 
 //POINTER #180 @ $2CBA88 - STRING #180 @ $2CAF70
@@ -1112,7 +1112,7 @@ Doodledude<end>
 //POINTER #184 @ $2CBAB8 - STRING #184 @ $2CAFA0
 
 #WRITE(GBA,$2CBAB8)
-Gobye<end>
+Sneakeel<end>
 
 
 //POINTER #185 @ $2CBAC4 - STRING #185 @ $2CAFAC
@@ -1124,25 +1124,25 @@ Spireel<end>
 //POINTER #186 @ $2CBAD0 - STRING #186 @ $2CAFB4
 
 #WRITE(GBA,$2CBAD0)
-Huuhuu<end>
+Woowoo<end>
 
 
 //POINTER #187 @ $2CBADC - STRING #187 @ $2CAFC4
 
 #WRITE(GBA,$2CBADC)
-Chonmagyo<end>
+Topknotfin<end>
 
 
 //POINTER #188 @ $2CBAE8 - STRING #188 @ $2CAFD4
 
 #WRITE(GBA,$2CBAE8)
-Ogyon<end>
+Molly Mist<end>
 
 
 //POINTER #189 @ $2CBAF4 - STRING #189 @ $2CAFE0
 
 #WRITE(GBA,$2CBAF4)
-Ogyan<end>
+Mellie Mest<end>
 
 
 //POINTER #190 @ $2CBB00 - STRING #190 @ $2CAFEC
@@ -1172,13 +1172,13 @@ Shmoe<end>
 //POINTER #194 @ $2CBB30 - STRING #194 @ $2CB020
 
 #WRITE(GBA,$2CBB30)
-Echigyoya<end>
+Swindlefin<end>
 
 
 //POINTER #195 @ $2CBB3C - STRING #195 @ $2CB02C
 
 #WRITE(GBA,$2CBB3C)
-Mijingou<end>
+Piraflea<end>
 
 
 //POINTER #196 @ $2CBB48 - STRING #196 @ $2CB038
@@ -1196,7 +1196,7 @@ Puchi Ogura #10<end>
 //POINTER #198 @ $2CBB60 - STRING #198 @ $2CB050
 
 #WRITE(GBA,$2CBB60)
-Tatsubo<end>
+Seanooter<end>
 
 
 //POINTER #199 @ $2CBB6C - STRING #199 @ $2CB05C
@@ -1244,13 +1244,13 @@ Deathroll<end>
 //POINTER #206 @ $2CBBC0 - STRING #206 @ $2CB0BC
 
 #WRITE(GBA,$2CBBC0)
-Sazan<end>
+Dropspike<end>
 
 
 //POINTER #207 @ $2CBBCC - STRING #207 @ $2CB0C8
 
 #WRITE(GBA,$2CBBCC)
-Balluun<end>
+Balloonie<end>
 
 
 //POINTER #208 @ $2CBBD8 - STRING #208 @ $2CB0D0
@@ -1274,7 +1274,7 @@ Plankdon<end>
 //POINTER #211 @ $2CBBFC - STRING #211 @ $2CB0F4
 
 #WRITE(GBA,$2CBBFC)
-Gandoss<end>
+Thudrock<end>
 
 
 //POINTER #212 @ $2CBC08 - STRING #212 @ $2CB100
@@ -1292,7 +1292,7 @@ Meltfy<end>
 //POINTER #214 @ $2CBC20 - STRING #214 @ $2CB11C
 
 #WRITE(GBA,$2CBC20)
-Pirill<end>
+Flitter<end>
 
 
 //POINTER #215 @ $2CBC2C - STRING #215 @ $2CB124
@@ -1304,7 +1304,7 @@ Gambeeta<end>
 //POINTER #216 @ $2CBC38 - STRING #216 @ $2CB130
 
 #WRITE(GBA,$2CBC38)
-Gamma<end>
+Glarebat<end>
 
 
 //POINTER #217 @ $2CBC44 - STRING #217 @ $2CB13C
@@ -1388,13 +1388,13 @@ Stangler<end>
 //POINTER #230 @ $2CBCE0 - STRING #230 @ $2CB1CC
 
 #WRITE(GBA,$2CBCE0)
-Chande<end>
+Chandy<end>
 
 
 //POINTER #231 @ $2CBCEC - STRING #231 @ $2CB1D8
 
 #WRITE(GBA,$2CBCEC)
-Jelibari<end>
+Jelberry<end>
 
 
 //POINTER #232 @ $2CBCF8 - STRING #232 @ $2CB1E8

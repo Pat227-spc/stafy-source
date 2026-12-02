@@ -20,11 +20,11 @@
 <:func> <1><1> <7> <0><line>
 <:se><line>
 <:if> <9><6><1><7> <go> <1><line>
-<rname><diamond>Jiiyan<line>
+<rname><diamond>Jeeves<line>
 <:obj> <1> <4><line>
 Fufufu... That's right, I have the last<line>
 Stache-ccine in my possession.<line>
-<redname><diamond>Jiiyan<line>
+<redname><diamond>Jeeves<line>
 If you want to save your friend, you must<line>
 defeat me.<line>
 <:c><line>
@@ -33,11 +33,11 @@ defeat me.<line>
 Waaaaaah! I'm hungry~! I wanna go home and<line>
 eat pudding~!<line>
 <:c><line>
-<redname><diamond>Jiiyan<line>
+<redname><diamond>Jeeves<line>
 <:obj> <1> <4><line>
 Is that right? Well then, let me deal with<line>
 this eyesore, and we can go home.<line>
-<redname><diamond>Jiiyan<line>
+<redname><diamond>Jeeves<line>
 Now, it's time for your defeat, Sir Starfy!<line>
 <:c><line>
 <wait><:obj> <3> <1><0> <0> <1><line>
@@ -58,11 +58,11 @@ Now, it's time for your defeat, Sir Starfy!<line>
 Oh, he's back... Can we just go home<line>
 already? I'm hungryyyy~<line>
 <:c><line>
-<redname><diamond>Jiiyan<line>
+<redname><diamond>Jeeves<line>
 <:obj> <1> <4><line>
 Do not worry, young master, this won't take<line>
 long.<line>
-<redname><diamond>Jiiyan<line>
+<redname><diamond>Jeeves<line>
 This old coot'll defeat him. As the butler<line>
 of the Ogura family!<line>
 <:c><line>

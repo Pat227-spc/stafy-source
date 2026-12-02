@@ -35,7 +35,7 @@ prepared for the consequences...!<line>
 It's too late to apologize now! This blemish<line>
 is your fault!!!<line>
 <redname><diamond>Puchi Ogura #5<line>
-Come, Numan! Let's make this brute regret<line>
+Come, Marsha! Let's make this brute regret<line>
 crossing me!<line>
 <:c><line>
 <wait><:func> <4><line>
@@ -78,12 +78,12 @@ crossing me!<line>
 <:obj> <1> <7> <9><8> <6><4> <4><0><line>
 [<wait_time> <8><0>]<line>
 <:obj> <1> <4><line>
-<rname><diamond>Numan<line>
+<rname><diamond>Marsha<line>
 How dare you make Lady Fifth so angry!<line>
-<redname><diamond>Numan<line>
+<redname><diamond>Marsha<line>
 And I'm the one who'll catch the fallout<line>
 later!<line>
-<redname><diamond>Numan<line>
+<redname><diamond>Marsha<line>
 That'll surely quell my grudge against you!<line>
 Kweh kweh kweh!<line>
 <:c><line>
@@ -102,7 +102,7 @@ Kweh kweh kweh!<line>
 <:obj> <1> <1><0> <2> <0><line>
 <:obj> <1> <7> <9><8> <6><4> <4><0><line>
 [<wait_time> <8><0>]<line>
-<rname><diamond>Numan<line>
+<rname><diamond>Marsha<line>
 How long will you let me relive some of my<line>
 pent up aggression? Kweh kweh kweh!<line>
 <:c><line>

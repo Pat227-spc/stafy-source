@@ -19,7 +19,7 @@
 <:func> <3> <1> <3><line>
 <:se><line>
 <:func> <0> <0><line>
-<rname><diamond>Funazou<line>
+<rname><diamond>Cletus Carp<line>
 S-stop! Go somewhere else!!!<line>
 <:func> <0> <1><line>
 [<wait_time> <4><0>]<line>
@@ -48,7 +48,7 @@ the hook!<line>
 <:func> <4><line>
 <:c><line>
 <wait><:func> <0> <5><line>
-<rname><diamond>Funazou<line>
+<rname><diamond>Cletus Carp<line>
 Y-you saved me, Ressie! Thank you!<line>
 [<wait_time> <1><8><0>]<line>
 <:func> <4><line>
@@ -74,19 +74,19 @@ Ressie's faaaaault!!!<line>
 [<wait_time> <1><8><0>]<line>
 <:func> <4><line>
 <:c><line>
-<redname><diamond>Jiiyan<line>
-Please don't cry, young master. Old Jiiyan<line>
+<redname><diamond>Jeeves<line>
+Please don't cry, young master. Old Jeeves<line>
 will think of something.<line>
 [<wait_time> <1><8><0>]<line>
 <:func> <4><line>
 <:c><line>
 <redname><diamond>Puchi Ogura #9<line>
-*hic* *hic* Jiiyan... you mean it? You'll do<line>
+*hic* *hic* Jeeves... you mean it? You'll do<line>
 somethin'?<line>
 [<wait_time> <1><8><0>]<line>
 <:func> <4><line>
 <:c><line>
-<redname><diamond>Jiiyan<line>
+<redname><diamond>Jeeves<line>
 But of course. Everything is for your<line>
 sake, young master...<line>
 [<wait_time> <1><8><0>]<line>

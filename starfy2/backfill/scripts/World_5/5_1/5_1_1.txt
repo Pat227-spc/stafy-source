@@ -32,7 +32,7 @@ happen?<line>
 <:c><line>
 <wait><:obj> <2> <9> <2><line>
 <:obj> <2> <4><line>
-<rname><diamond>Orisu<line>
+<rname><diamond>Nutty<line>
 Oh, please listen to my story!<line>
 <:c><line>
 <wait><:sd><line>
@@ -56,10 +56,10 @@ Wait, that ain't the point!<line>
 We can't go any further like this!<line>
 <:c><line>
 <wait><:obj> <2> <4><line>
-<rname><diamond>Orisu<line>
+<rname><diamond>Nutty<line>
 That's right~! Oh!<line>
 [<wait_time> <3><0>]<line>
-I just want to see Korisu again soon! <textcolor_d><heart><textcolor_0><line>
+I just want to see Hazel again soon! <textcolor_d><heart><textcolor_0><line>
 <:c><line>
 <wait><:obj> <1> <4><line>
 <rname><diamond>Moe<line>
@@ -67,15 +67,15 @@ In that case, why didn't you just head<line>
 down and pull up that cork yourself?<line>
 <:c><line>
 <wait><:obj> <2> <4><line>
-<rname><diamond>Orisu<line>
+<rname><diamond>Nutty<line>
 If it were that simple, I would've done it<line>
 already. But if I pull up that cork, I'll<line>
 drown!<line>
-<redname><diamond>Orisu<line>
+<redname><diamond>Nutty<line>
 I can swim a little, but all the way<line>
 underwater? No way! I'd get water in my<line>
 ears!<line>
-<redname><diamond>Orisu<line>
+<redname><diamond>Nutty<line>
 So I was hoping you two, since you look like<line>
 good swimmers, could be our 'bridge of<line>
 love'...<line>
